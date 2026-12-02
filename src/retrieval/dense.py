@@ -2,15 +2,19 @@
 import time
 import uuid
 
+from fastembed import TextEmbedding
 from qdrant_client import QdrantClient, models
-from sentence_transformers import SentenceTransformer
 
 from src.config import settings
 
 
 @lru_cache
 def embedder():
-    return SentenceTransformer(settings().embedding_model)
+    cfg = settings()
+    return TextEmbedding(
+        model_name=cfg.embedding_model,
+        threads=1,
+    )
 
 
 @lru_cache
@@ -31,7 +35,7 @@ def ensure_collection():
         db.create_collection(
             collection_name=cfg.collection,
             vectors_config=models.VectorParams(
-                size=embedder().get_sentence_embedding_dimension(),
+                size=384,
                 distance=models.Distance.COSINE,
             ),
         )
@@ -44,19 +48,17 @@ def upsert_chunks(chunks):
     cfg, db = settings(), client()
     ensure_collection()
 
-    print(f"Generating embeddings for {len(chunks)} chunks...")
-
-    vectors = embedder().encode(
-        [c["text"] for c in chunks],
-        normalize_embeddings=True,
-        show_progress_bar=True,
-        batch_size=16,
-    ).tolist()
+    vectors = list(
+        embedder().embed(
+            [c["text"] for c in chunks],
+            batch_size=16,
+        )
+    )
 
     points = [
         models.PointStruct(
             id=str(uuid.uuid5(uuid.NAMESPACE_URL, c["chunk_id"])),
-            vector=v,
+            vector=v.tolist(),
             payload=c,
         )
         for c, v in zip(chunks, vectors)
@@ -67,8 +69,6 @@ def upsert_chunks(chunks):
 
     for start in range(0, len(points), batch_size):
         batch = points[start:start + batch_size]
-        batch_number = (start // batch_size) + 1
-        total_batches = (len(points) + batch_size - 1) // batch_size
 
         for attempt in range(1, 4):
             try:
@@ -77,30 +77,16 @@ def upsert_chunks(chunks):
                     points=batch,
                     wait=True,
                 )
-
                 total_uploaded += len(batch)
-
                 print(
-                    f"Uploaded batch {batch_number}/{total_batches} "
-                    f"({total_uploaded}/{len(points)} points)"
+                    f"Uploaded {total_uploaded}/{len(points)} points"
                 )
                 break
 
-            except Exception as exc:
+            except Exception:
                 if attempt == 3:
-                    print(f"Batch {batch_number} failed after 3 attempts.")
                     raise
-
-                wait_seconds = 2 ** attempt
-
-                print(
-                    f"Batch {batch_number} attempt {attempt} failed: {exc}"
-                )
-                print(f"Retrying in {wait_seconds} seconds...")
-
-                time.sleep(wait_seconds)
-
-    print(f"Successfully uploaded {total_uploaded} points to Qdrant.")
+                time.sleep(2 ** attempt)
 
     return total_uploaded
 
@@ -109,9 +95,8 @@ def search_dense(query, limit=12):
     cfg, db = settings(), client()
     ensure_collection()
 
-    vector = embedder().encode(
-        query,
-        normalize_embeddings=True,
+    vector = next(
+        iter(embedder().embed([query]))
     ).tolist()
 
     hits = db.query_points(

@@ -2,8 +2,6 @@
 import re
 from functools import lru_cache
 
-from sentence_transformers import CrossEncoder
-
 from src.config import settings
 
 
@@ -14,7 +12,9 @@ DOCUMENT_TYPE_BOOST = 0.5
 
 @lru_cache
 def model():
-    """Load and cache the CrossEncoder model."""
+    """Load and cache the CrossEncoder model only when required."""
+    from sentence_transformers import CrossEncoder
+
     return CrossEncoder(settings().reranker_model)
 
 
@@ -79,7 +79,6 @@ def apply_document_type_boost(
         for doc in docs
     )
 
-    # Do not alter ranking if no matching type was retrieved.
     if not has_matching_type:
         return [
             {
@@ -94,7 +93,6 @@ def apply_document_type_boost(
 
     for doc in docs:
         matching = doc.get("document_type") == requested_type
-
         metadata_boost = boost if matching else 0.0
 
         adjusted.append({
@@ -134,13 +132,11 @@ def rerank(query, docs, limit=5):
         for doc, score in zip(docs, scores)
     ]
 
-    # First establish semantic relevance ranking.
     ranked.sort(
         key=lambda doc: doc["rerank_score"],
         reverse=True,
     )
 
-    # Apply metadata preference only after relevance scoring.
     requested_type = detect_document_type(query)
 
     ranked = apply_document_type_boost(
