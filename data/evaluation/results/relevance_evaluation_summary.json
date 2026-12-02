@@ -1,0 +1,22 @@
+{
+    "precision_at_5": {
+        "original_average": 0.725,
+        "adjusted_average": 0.75,
+        "change": 0.025
+    },
+    "pooled_recall_at_5": {
+        "original_average": 0.975,
+        "adjusted_average": 1.0,
+        "change": 0.025
+    },
+    "mrr": {
+        "original_average": 0.9375,
+        "adjusted_average": 0.9375,
+        "change": 0.0
+    },
+    "ndcg_at_5": {
+        "original_average": 0.921,
+        "adjusted_average": 0.941,
+        "change": 0.0201
+    }
+}

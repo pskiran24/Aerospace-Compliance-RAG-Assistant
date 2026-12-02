@@ -1,0 +1,59 @@
+{
+    "Q001": {
+        "0cf1458f8d4ef616a157d3ca92dbe63f460849fd": 2,
+        "7edac9054f9a2e2759ee0b889aeb441e3715cb45": 2,
+        "8de324e4af888590533f6f97c30951c5ee2f5b4a": 2,
+        "12f9491b8c94929e9df9c47bed5450ec43be8c48": 0,
+        "335d82052b780dc2c48bdae51173c19e369eb32d": 0
+    },
+    "Q002": {
+        "9a9e22e2e43fe1a85cc8b94641cf81705fc25099": 2,
+        "f49e8926aed227c418291378825a049e53d41bcf": 1,
+        "152c741e3c2d98aee4822cb078fc1cc7e7aa60d5": 1,
+        "a91a9aaea2e46ecf4b9245adc022fed361fe3526": 0,
+        "7edac9054f9a2e2759ee0b889aeb441e3715cb45": 0
+    },
+    "Q003": {
+        "ff58b55fb1d63bfd51ed97b97ea13d5fb103e3e4": 2,
+        "bbc00e320e1c6f96a9531155a3fe053f2a42b539": 2,
+        "395adc3fb81c09ad1b46066d4bd5649493a310e8": 2,
+        "335d82052b780dc2c48bdae51173c19e369eb32d": 0,
+        "abc1f2eb971a600e2801feccf649e7f5e3954a81": 0
+    },
+    "Q004": {
+        "ba25bb0223b26143f9ea0a3642e97acceca3f915": 2,
+        "5d2e1d4e7a80d882fbfe77043b7ad73785a44851": 1,
+        "e3403dae9b850c54a36b5f40924426b934d6f74f": 2,
+        "2ac28a35a6303030792e806f189036bc04b9ff65": 1,
+        "7761bb5a734ce6f1b33164fc2aa60938c985b468": 2
+    },
+    "Q005": {
+        "e5c91f6935fa135e3b0bbd4f42a34f49233bae55": 2,
+        "d94e8bafb119db6889ea85fa929d4ebe5662ee26": 2,
+        "f49e8926aed227c418291378825a049e53d41bcf": 2,
+        "2750445f7cf069d1108e846964463ad2628357a7": 1,
+        "9fd7bb2daccce80046be8cfdcb0a15d1f126d8d3": 2,
+        "a91a9aaea2e46ecf4b9245adc022fed361fe3526": 0
+    },
+    "Q006": {
+        "8de324e4af888590533f6f97c30951c5ee2f5b4a": 2,
+        "7edac9054f9a2e2759ee0b889aeb441e3715cb45": 2,
+        "0cf1458f8d4ef616a157d3ca92dbe63f460849fd": 2,
+        "19a28e1236c66954471f0b8304178653445e1b07": 0,
+        "cac6f3103adb77a20f547c8467dbf65e8dae71fa": 0
+    },
+    "Q007": {
+        "e708e35ec2da1fdcf9d1edbc300e0e69e5fa505c": 2,
+        "bee80fe4ebf22cab3860ef5fb53921f83c0bc92f": 2,
+        "8647a7b2001f0727d7b324f97d786413c7886bdb": 1,
+        "c4693203b9cb7f7ff52d98be93d28ac425a42e51": 2,
+        "778688ce37f5108c01593a663329ae4d2525a7cf": 2
+    },
+    "Q008": {
+        "12f9491b8c94929e9df9c47bed5450ec43be8c48": 0,
+        "e93ed6e94f46e4f68572faa7eef1ebd5117a4c26": 1,
+        "aead9e2546de28cf713363e2e45f90025d14c1d4": 2,
+        "5d2e1d4e7a80d882fbfe77043b7ad73785a44851": 2,
+        "335d82052b780dc2c48bdae51173c19e369eb32d": 0
+    }
+}

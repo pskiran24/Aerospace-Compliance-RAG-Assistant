@@ -1,0 +1,165 @@
+﻿{
+  "benchmark_version": "1.0",
+  "project": "Aerospace Compliance RAG Assistant",
+  "purpose": "Source-grounded answer quality evaluation for an educational research prototype. Not for operational maintenance or airworthiness decisions.",
+  "questions": [
+    {
+      "id": "Q001",
+      "question": "Are SAIB recommendations mandatory?",
+      "reference_answer": "The three SAIBs in this dataset state that they are for information only and that their recommendations are not mandatory. They communicate specific airworthiness concerns and recommendations. Each also states that the concern described does not currently warrant Airworthiness Directive action under 14 CFR Part 39.",
+      "expected_sources": [
+        {"file": "2023-09.pdf", "pages": [1]},
+        {"file": "2024-06.pdf", "pages": [1]},
+        {"file": "2025-06.pdf", "pages": [1]}
+      ],
+      "key_points": [
+        "SAIB recommendations in the supplied documents are not mandatory",
+        "SAIBs communicate airworthiness concerns",
+        "The supplied SAIBs distinguish their recommendations from AD action"
+      ],
+      "limitations": [
+        "Do not generalize this statement to every FAA document or regulatory requirement",
+        "Do not claim that an SAIB overrides an applicable AD"
+      ]
+    },
+    {
+      "id": "Q002",
+      "question": "What does an Airworthiness Directive require?",
+      "reference_answer": "An Airworthiness Directive identifies the affected products and unsafe condition and specifies required actions and compliance times. For example, AD 2025-04-01 requires specified inlet-cowl fastener and spacer actions, or an allowed alternative, and requires applicable maintenance or inspection program revisions to incorporate new airworthiness limitations. The exact requirements depend on the individual AD.",
+      "expected_sources": [
+        {"file": "2025-03401.pdf", "pages": [1, 6, 7]}
+      ],
+      "key_points": [
+        "Identifies affected products and an unsafe condition",
+        "Specifies required actions",
+        "Specifies compliance times",
+        "Requirements vary by individual AD"
+      ],
+      "limitations": [
+        "Do not present the example actions as requirements of every AD",
+        "Do not invent compliance times or procedures"
+      ]
+    },
+    {
+      "id": "Q003",
+      "question": "What is the purpose of an Advisory Circular?",
+      "reference_answer": "An FAA Advisory Circular provides guidance and information about aviation regulations, standards, and methods of compliance. AC 120-16G explains the scope and content of air carrier maintenance programs and their ten elements. It describes one method of compliance; an alternate method may be used if acceptable to the FAA.",
+      "expected_sources": [
+        {"file": "AC_120-16G.pdf", "pages": [1, 4]}
+      ],
+      "key_points": [
+        "Provides guidance and information",
+        "Can describe a method of compliance",
+        "AC 120-16G covers air carrier maintenance programs",
+        "An acceptable alternate method may be available"
+      ],
+      "limitations": [
+        "Do not describe an AC as automatically creating a regulation",
+        "Do not assume every AC has identical scope or audience"
+      ]
+    },
+    {
+      "id": "Q004",
+      "question": "What are the requirements for an aircraft maintenance program?",
+      "reference_answer": "For the air carrier operations addressed by AC 120-16G, the maintenance program must ensure that aircraft released to service are airworthy and properly maintained, maintenance and alterations are performed in accordance with the maintenance manual, and competent personnel, adequate facilities, and equipment are provided. AC 120-16G describes ten elements: airworthiness responsibility, maintenance manual, maintenance organization, accomplishment and approval of maintenance and alterations, maintenance schedule, Required Inspection Items, recordkeeping, contract maintenance, personnel training, and Continuing Analysis and Surveillance System.",
+      "expected_sources": [
+        {"file": "AC_120-16G.pdf", "pages": [1, 4]}
+      ],
+      "key_points": [
+        "Airworthiness of aircraft released to service",
+        "Maintenance and alterations follow the maintenance manual",
+        "Competent personnel",
+        "Adequate facilities and equipment",
+        "Ten maintenance program elements"
+      ],
+      "limitations": [
+        "AC 120-16G addresses air carrier maintenance programs under Parts 121 and 135",
+        "Do not present its ten elements as a universal checklist for every aircraft operator"
+      ]
+    },
+    {
+      "id": "Q005",
+      "question": "What conditions make an Airworthiness Directive applicable to an aircraft?",
+      "reference_answer": "Applicability is determined by the specific aircraft models, series, configurations, parts, and other criteria stated in the individual AD. For example, AD 2025-04-01 identifies specified Boeing 737 series airplanes. Its applicability discussion also addresses inlet-cowl part numbers and their effectivity. Another supplied AD identifies ATR42-500 and ATR72-212A airplanes. The applicable AD must be checked for its exact criteria.",
+      "expected_sources": [
+        {"file": "2025-03401.pdf", "pages": [2, 6]},
+        {"file": "FAA-2024-2718-0004_content.pdf", "pages": [1, 2]}
+      ],
+      "key_points": [
+        "Aircraft model and series",
+        "Configuration or affected parts where specified",
+        "The individual AD's applicability paragraph",
+        "Applicability criteria differ between ADs"
+      ],
+      "limitations": [
+        "Do not assume an AD applies to every aircraft of a manufacturer",
+        "Do not infer applicability without checking the individual AD"
+      ]
+    },
+    {
+      "id": "Q006",
+      "question": "What information does a Special Airworthiness Information Bulletin provide?",
+      "reference_answer": "An SAIB informs owners, operators, and maintainers about a specific airworthiness concern and may communicate FAA recommendations. The supplied examples address fuel and engine oil system hose assemblies, PW545 engine oil servicing issues, and high-pressure turbine failure concerns. The supplied SAIBs state that their recommendations are not mandatory.",
+      "expected_sources": [
+        {"file": "2023-09.pdf", "pages": [1]},
+        {"file": "2024-06.pdf", "pages": [1]},
+        {"file": "2025-06.pdf", "pages": [1]}
+      ],
+      "key_points": [
+        "Communicates an airworthiness concern",
+        "Identifies affected products or systems",
+        "May provide recommendations",
+        "Supplied SAIBs state recommendations are not mandatory"
+      ],
+      "limitations": [
+        "Do not invent recommendations not present in the relevant SAIB",
+        "Do not treat an SAIB as an AD"
+      ]
+    },
+    {
+      "id": "Q007",
+      "question": "What guidance is available for maintenance human factors training?",
+      "reference_answer": "AC 120-72A provides references and training materials to help organizations develop, implement, reinforce, and assess Maintenance Human Factors training tailored to their needs. It identifies topics including human factors introduction, safety culture and organizational factors, human performance and limitations, human error, physiological factors, workplace communication, the physical work environment, and workplace hazards. Appendix A provides related training resources.",
+      "expected_sources": [
+        {"file": "AC_120-72A_Ed_Update_(1-31-23).pdf", "pages": [1, 4, 6]}
+      ],
+      "key_points": [
+        "Training should be matched to organizational needs",
+        "Guidance and references for developing and assessing training",
+        "Human performance and limitations",
+        "Safety culture and human error",
+        "Communication and workplace hazards",
+        "Appendix A contains related material"
+      ],
+      "limitations": [
+        "The AC states that it is not mandatory and does not constitute a regulation",
+        "Do not claim that the AC mandates specific human factors training content"
+      ]
+    },
+    {
+      "id": "Q008",
+      "question": "What are the FAA recommendations for aircraft maintenance?",
+      "reference_answer": "The supplied FAA documents have different roles. AC 120-16G provides guidance on air carrier maintenance programs and describes regulatory responsibilities and program elements. The supplied SAIBs communicate specific airworthiness concerns and recommendations, which those bulletins state are not mandatory. The supplied ADs establish required actions and compliance times for the products within their applicability. The relevant document must be checked before describing a recommendation or requirement.",
+      "expected_sources": [
+        {"file": "AC_120-16G.pdf", "pages": [1, 4]},
+        {"file": "AC_120-72A_Ed_Update_(1-31-23).pdf", "pages": [1, 4]},
+        {"file": "2023-09.pdf", "pages": [1]},
+        {"file": "2024-06.pdf", "pages": [1]},
+        {"file": "2025-06.pdf", "pages": [1]},
+        {"file": "2025-03401.pdf", "pages": [1, 6]},
+        {"file": "FAA-2024-2718-0004_content.pdf", "pages": [1, 2]}
+      ],
+      "key_points": [
+        "Distinguish Advisory Circular guidance from mandatory regulations",
+        "Distinguish SAIB recommendations from AD requirements",
+        "AD requirements apply according to their individual applicability",
+        "Recommendations and required actions must be grounded in the relevant source"
+      ],
+      "limitations": [
+        "This is a synthesis of the supplied documents, not a complete list of FAA maintenance requirements",
+        "Do not combine recommendations and mandatory requirements into one category",
+        "Do not provide operational maintenance instructions"
+      ]
+    }
+  ]
+}

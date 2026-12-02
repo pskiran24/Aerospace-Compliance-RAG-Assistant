@@ -1,0 +1,9 @@
+query_id,question,original_precision_at_5,original_pooled_recall_at_5,original_mrr,original_ndcg_at_5,adjusted_precision_at_5,adjusted_pooled_recall_at_5,adjusted_mrr,adjusted_ndcg_at_5
+Q001,Are SAIB recommendations mandatory?,0.6,1.0,1.0,1.0,0.6,1.0,1.0,1.0
+Q002,What does an Airworthiness Directive require?,0.6,1.0,1.0,0.9832,0.6,1.0,1.0,1.0
+Q003,What is the purpose of an Advisory Circular?,0.6,1.0,1.0,1.0,0.6,1.0,1.0,1.0
+Q004,What are the requirements for an aircraft maintenance program?,1.0,1.0,1.0,0.9323,1.0,1.0,1.0,0.9323
+Q005,What conditions make an Airworthiness Directive applicable to an aircraft?,0.8,0.8,1.0,0.8454,1.0,1.0,1.0,0.9891
+Q006,What information does a Special Airworthiness Information Bulletin provide?,0.6,1.0,1.0,1.0,0.6,1.0,1.0,1.0
+Q007,What guidance is available for maintenance human factors training?,1.0,1.0,1.0,0.972,1.0,1.0,1.0,0.972
+Q008,What are the FAA recommendations for aircraft maintenance?,0.6,1.0,0.5,0.6347,0.6,1.0,0.5,0.6347

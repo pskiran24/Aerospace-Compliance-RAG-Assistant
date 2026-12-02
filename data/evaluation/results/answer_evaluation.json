@@ -1,0 +1,1041 @@
+{
+  "summary": {
+    "benchmark_version": "1.0",
+    "total_questions": 8,
+    "successful_questions": 8,
+    "failed_questions": 0,
+    "average_latency_seconds": 8.145,
+    "average_key_point_coverage": 0.4958,
+    "average_reference_similarity": 0.0515,
+    "average_expected_source_coverage": 0.5312,
+    "questions_with_valid_citations": 8,
+    "citation_validity_rate": 1.0,
+    "abstained_questions": 0,
+    "blocked_questions": 0,
+    "evaluation_note": "Heuristic metrics only. Text similarity and key-point matching do not establish factual correctness or semantic citation support. Manual review is required."
+  },
+  "results": [
+    {
+      "id": "Q001",
+      "question": "Are SAIB recommendations mandatory?",
+      "reference_answer": "The three SAIBs in this dataset state that they are for information only and that their recommendations are not mandatory. They communicate specific airworthiness concerns and recommendations. Each also states that the concern described does not currently warrant Airworthiness Directive action under 14 CFR Part 39.",
+      "generated_answer": "No, SAIB recommendations are not mandatory [2025-06.pdf, PDF p. 1], [2023-09.pdf, PDF p. 1], [2024-06.pdf, PDF p. 1]. Special Airworthiness Information Bulletins state that \"This is information only. Recommendations aren’t mandatory\" [2025-06.pdf, PDF p. 1], [2023-09.pdf, PDF p. 1], [2024-06.pdf, PDF p. 1].",
+      "abstained": false,
+      "blocked": false,
+      "block_reason": null,
+      "latency_seconds": 20.55,
+      "key_point_coverage": {
+        "matched": 1,
+        "total": 3,
+        "coverage": 0.3333,
+        "details": [
+          {
+            "key_point": "SAIB recommendations in the supplied documents are not mandatory",
+            "matched": true,
+            "token_overlap": 0.6667
+          },
+          {
+            "key_point": "SAIBs communicate airworthiness concerns",
+            "matched": false,
+            "token_overlap": 0.25
+          },
+          {
+            "key_point": "The supplied SAIBs distinguish their recommendations from AD action",
+            "matched": false,
+            "token_overlap": 0.1667
+          }
+        ]
+      },
+      "reference_similarity": 0.0443,
+      "expected_source_coverage": {
+        "matched_pages": 3,
+        "expected_pages": 3,
+        "coverage": 1.0,
+        "matched": [
+          {
+            "file": "2023-09.pdf",
+            "page": 1
+          },
+          {
+            "file": "2024-06.pdf",
+            "page": 1
+          },
+          {
+            "file": "2025-06.pdf",
+            "page": 1
+          }
+        ],
+        "missing": []
+      },
+      "citation_validation": {
+        "citation_count": 6,
+        "valid_evidence_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_evidence_ids": [],
+        "invalid_source_citations": [],
+        "unresolved_references": [],
+        "all_citations_valid": true
+      },
+      "has_citations": true,
+      "retrieved_sources": [
+        {
+          "source": "2025-06.pdf",
+          "doc_id": "2025-06",
+          "title": "2025-06",
+          "document_type": "SAIB",
+          "page": 1,
+          "chunk_id": "0cf1458f8d4ef616a157d3ca92dbe63f460849fd",
+          "text": "FAA Aviation Safety SPECIAL AIRWORTHINESS INFORMATION BULLETIN SUBJ: High Pressure Turbines SAIB: 2025-06 Date: July2 22, 2025 This is information only. Recommendations aren’t mandatory. Introduction This Special Airworthiness Information Bulletin (SAIB) alerts owners, operators, and maintainers of airplanes with Pratt & Whitney Division (P&W) Model PW4050, PW4052, PW4056, PW4060, PW4060A, PW4060C, PW4062, PW4062A, PW4152, PW4156, PW4156A, PW4158, PW4160, PW4460, PW4462, and PW4650 engines about a concern related to a failure mode in the high pressure turbine (HPT). At this time, the airworthiness concern is not an unsafe condition that would warrant airworthiness directive (AD) action under Title 14 of the Code of Federal Regulations (14 CFR) part 39. Background This SAIB was prompted by an engine failure that occurred in the Netherlands on February 20, 2021. During the airplane’s climb, components exited the exhaust tailpipe of the engine, injuring two individuals and damaging property on the ground. The crew performed a commanded in-flight shutdown and landed uneventfully. The root cause of the engine failure was determined to be increased temperature exposure and spalling of"
+        },
+        {
+          "source": "2023-09.pdf",
+          "doc_id": " ",
+          "title": " ",
+          "document_type": "SAIB",
+          "page": 1,
+          "chunk_id": "7edac9054f9a2e2759ee0b889aeb441e3715cb45",
+          "text": "FAA Aviation Safety SPECIAL AIRWORTHINESS INFORMATION BULLETIN SUBJ: FUEL AND ENGINE OIL SYSTEM HOSE ASSEMBLIES SAIB: 2023-09 Date: September 14, 2023 This is information only. Recommendations aren’t mandatory. Introduction This Special Airworthiness Information Bulletin (SAIB) informs owners and operators of aircraft installed with Parker Stratoflex 124-, 130-, and 170-series hoses qualified to TSO-C53a and 124K-, 156-, and 171K-series hoses qualified to TSO-C75 of an airworthiness concern regarding standards used to qualify the hoses to TSO requirements. At this time, the airworthiness concern is not an unsafe condition that would warrant airworthiness directive (AD) action under Title 14 of the Code of Federal Regulations (14 CFR) part 39. Background While performing regular oversight activities, the FAA discovered multiple instances of qualification discrepancies to hoses produced by Parker Hannifin, Stratoflex Products Division (Parker SPD). TSO-C53a and TSO-C75 call out specific revision levels of the standards defining performance requirements for the various types and classes of hoses. Parker SPD produces hoses to industry standards developed by the Society of Automotive"
+        },
+        {
+          "source": "2024-06.pdf",
+          "doc_id": " ",
+          "title": " ",
+          "document_type": "SAIB",
+          "page": 1,
+          "chunk_id": "8de324e4af888590533f6f97c30951c5ee2f5b4a",
+          "text": "FAA Aviation Safety SPECIAL AIRWORTHINESS INFORMATION BULLETIN SUBJ: Oil Servicing Issues on Pratt & Whitney Canada PW545 Series Engines SAIB: 2024-06 Date: 11/18/2024 This is information only. Recommendations aren’t mandatory. Introduction This Special Airworthiness Information Bulletin is to raise awareness of oil servicing issues leading to alert warnings and in-flight shutdowns on Pratt & Whitney Canada (P&WC) PW545 series engines and provides recommendations for performing optimal oil servicing practices. At this time, the airworthiness concern is not an unsafe condition that would warrant airworthiness directive (AD) action under Title 14 of the Code of Federal Regulations (14 CFR) part 39. Background After receiving reports of engine in-flight shutdowns and flight deck alert warnings due to low oil pressure (LOP) indications, a P&WC investigation discovered that those shutdowns and warnings were the result of under-servicing the oil system. Servicing the oil system to levels that are below the MIN level (too low) may result in lowering the acceptable oil quantity during operation which will reduce the required oil supply to the main engine oil pump. Insufficient oil supply"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 59,
+          "chunk_id": "12f9491b8c94929e9df9c47bed5450ec43be8c48",
+          "text": "______________________________________________________________________ ______________________________________________________________________ ______________________________________________________________________ ______________________________________________________________________ ______________________________________________________________________ ______________________________________________________________________ Advisory Circular Feedback Form If you find an error in this AC, have recommendations for improving it, or have suggestions for new items/subjects to be added, you may let us know by emailing the Aircraft Maintenance Division (AFS-300) at 9-AWA-AFS-300-Division-Directives@faa.gov or contacting the Flight Standards Directives Management Officer. Subject: AC 120-16G, Air Carrier Maintenance Programs Date: _____________________ Please check all appropriate line items: An error (procedural or typographical) has been noted in paragraph ____________ on page _______. Recommend paragraph _____________ on page __________ be changed as follows: In a future change to this AC, please cover the following subject: (Briefly describe what you want added.) Other comments: I would"
+        },
+        {
+          "source": "FAA-2024-2718-0004_content.pdf",
+          "doc_id": "FAA-2024-2718-0004_content",
+          "title": "FAA-2024-2718-0004_content",
+          "document_type": "AD",
+          "page": 3,
+          "chunk_id": "9d718520e22512e2e3c1304d75d9144ac00b0cf8",
+          "text": "uctions, searching existing data sources, gathering and maintaining the data needed, and completing and reviewing the collection of information. All responses to this collection of information are mandatory. Send comments regarding this burden estimate or any other aspect of this collection of information, including suggestions for reducing this burden, to: Information Collection Clearance Officer, Federal Aviation Administration, 10101 Hillwood Parkway, Fort Worth, TX 76177–1524. Authority for This Rulemaking Title 49 of the United States Code specifies the FAA’s authority to issue rules on aviation safety. Subtitle I, section 106, describes the authority of the FAA Administrator. Subtitle VII: Aviation Programs, describes in more detail the scope of the Agency’s authority. The FAA is issuing this rulemaking under the authority described in Subtitle VII, Part A, Subpart III, Section 44701: General requirements. Under that section, Congress charges the FAA with promoting safe flight of civil aircraft in air commerce by prescribing regulations for practices, methods, and procedures the Administrator finds necessary for safety in air commerce. This regulation is within the scope of"
+        }
+      ],
+      "limitations": [
+        "Do not generalize this statement to every FAA document or regulatory requirement",
+        "Do not claim that an SAIB overrides an applicable AD"
+      ]
+    },
+    {
+      "id": "Q002",
+      "question": "What does an Airworthiness Directive require?",
+      "reference_answer": "An Airworthiness Directive identifies the affected products and unsafe condition and specifies required actions and compliance times. For example, AD 2025-04-01 requires specified inlet-cowl fastener and spacer actions, or an allowed alternative, and requires applicable maintenance or inspection program revisions to incorporate new airworthiness limitations. The exact requirements depend on the individual AD.",
+      "generated_answer": "Based on the retrieved evidence, an Airworthiness Directive (AD) requires you to accomplish the provisions of ADs issued by the FAA under 14 CFR part 39 [AC_120-16G.pdf, PDF p. 15]. Specific actions required by an AD may include:\n\n* Replacing fasteners on specific components (such as fan cowl support beam hinge fittings) [2025-03401.pdf, PDF p. 7].\n* Modifying assemblies and installing external doublers or serviceable parts [2025-03401.pdf, PDF p. 7].\n* Revising existing maintenance or inspection programs to incorporate new airworthiness limitations [2025-03401.pdf, PDF p. 7].",
+      "abstained": false,
+      "blocked": false,
+      "block_reason": null,
+      "latency_seconds": 4.69,
+      "key_point_coverage": {
+        "matched": 1,
+        "total": 4,
+        "coverage": 0.25,
+        "details": [
+          {
+            "key_point": "Identifies affected products and an unsafe condition",
+            "matched": false,
+            "token_overlap": 0.0
+          },
+          {
+            "key_point": "Specifies required actions",
+            "matched": true,
+            "token_overlap": 0.6667
+          },
+          {
+            "key_point": "Specifies compliance times",
+            "matched": false,
+            "token_overlap": 0.0
+          },
+          {
+            "key_point": "Requirements vary by individual AD",
+            "matched": false,
+            "token_overlap": 0.25
+          }
+        ]
+      },
+      "reference_similarity": 0.0643,
+      "expected_source_coverage": {
+        "matched_pages": 1,
+        "expected_pages": 3,
+        "coverage": 0.3333,
+        "matched": [
+          {
+            "file": "2025-03401.pdf",
+            "page": 7
+          }
+        ],
+        "missing": [
+          {
+            "file": "2025-03401.pdf",
+            "page": 1
+          },
+          {
+            "file": "2025-03401.pdf",
+            "page": 6
+          }
+        ]
+      },
+      "citation_validation": {
+        "citation_count": 4,
+        "valid_evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "invalid_evidence_ids": [],
+        "invalid_source_citations": [],
+        "unresolved_references": [],
+        "all_citations_valid": true
+      },
+      "has_citations": true,
+      "retrieved_sources": [
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 15,
+          "chunk_id": "9a9e22e2e43fe1a85cc8b94641cf81705fc25099",
+          "text": "maintenance program. This is one of the desired outcomes of a well-functioning Continuing Analysis and Surveillance System (CASS), which we explain in more detail in Chapter 11 of this AC, and in the current edition of AC 120-79, Developing and Implementing an Air Carrier Continuing Analysis and Surveillance System. (2) Airworthiness Directives (AD). You are required to accomplish the provisions of ADs that we issue by 14 CFR part 39. While not specifically required by any regulation, you should also include in your manual a process for managing ADs (i.e., evaluating, accomplishing, and verifying ADs). Your AD management process, as described in the current edition of AC 39-9, Airworthiness Directives Management Process, should include the following six elements: planning, support, provisioning, implementing, recording, and auditing. You may not Par 3-3 Page 9"
+        },
+        {
+          "source": "2025-03401.pdf",
+          "doc_id": "2025-03401",
+          "title": "2025-03401",
+          "document_type": "AD",
+          "page": 7,
+          "chunk_id": "d94e8bafb119db6889ea85fa929d4ebe5662ee26",
+          "text": "al rule. SUMMARY: The FAA is adopting a new airworthiness directive (AD) for all The Boeing Company Model 737–600, –700, –700C, –800, –900, and –900ER series airplanes. This AD was prompted by two engine fan blade-out (FBO) events that resulted in the separation of engine inlet cowl and fan cowl parts from the airplane. In one event, fan cowl parts damaged the fuselage, which caused loss of pressurization and subsequent emergency descent. This AD requires replacing the fasteners on the fan cowl support beam hinge fittings for certain airplanes and, for all airplanes, requires modifying the radial restraint assembly and installing an external doubler at the starter vent, or as an option, installing a serviceable fan cowl. This AD also requires revising the existing maintenance or inspection program, as applicable, to incorporate new airworthiness limitations. The FAA is issuing this AD to address the unsafe condition on these products. DATES: This AD is effective April 8, 2025. The Director of the Federal Register approved the incorporation by reference of a certain publication listed in this AD as of April 8, 2025. ADDRESSES: AD Docket: You may examine the AD docket at"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 14,
+          "chunk_id": "7761bb5a734ce6f1b33164fc2aa60938c985b468",
+          "text": "element, such as maintenance time limitations, recordkeeping, Airworthiness Directive (AD) management, maintenance program management and oversight, contract maintenance management and oversight, and personnel training. This section usually includes a description of your scheduled maintenance tasks, procedural information, and detailed instructions, or specific air carrier maintenance manual references for accomplishing your maintenance tasks. Additionally, you should describe criteria for initiating functional evaluation flights in this part of the maintenance manual, along with procedural requirements for them. In this portion of your manual, you should also include criteria and procedural information for unscheduled inspections, such as those associated with lightning strikes, tail strikes, engine temperature exceedance, hazardous material (hazmat) spills, hard or overweight landings, and any very high-load event. (2) You should have a comprehensive process in the unscheduled maintenance portion of your manual that addresses those rare, extremely high-load events that occur to aircraft. Specifically, you should have inspection processes that you use following certain high-load"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 38,
+          "chunk_id": "0bb333936046fae37452b89d1923ff5cc5a33e83",
+          "text": "b). Furthermore, parts 121 and 135 require you to prepare either an Airworthiness Release Form or a log entry before you can operate your air carrier aircraft after you perform any maintenance, preventive maintenance, or alterations, whether you operate the aircraft in air transportation or not. (2) Your approval for return to service certification and documentation required by § 121.709 or § 135.443 is a singular requirement, but you may execute it in one of two ways: (a) You may complete an Airworthiness Release Form and give it to the PIC. If you use an Airworthiness Release Form, you must keep it separate and distinct from the aircraft log. It is not included in the maintenance record requirements. The separate and distinct requirement corresponds to the requirements in §§ 121.380(a)(1) and 121.709(d). In modern day environments, you are most likely to use the log entry method to comply with § 121.709 or § 135.443. Other than form or format, there is no legal or technical difference between an Airworthiness Release Form and a log entry. (b) If you make a log entry, you do not have to issue an Airworthiness Release Form. To avoid confusion and to be consistent with the"
+        },
+        {
+          "source": "FAA-2024-2718-0004_content.pdf",
+          "doc_id": "FAA-2024-2718-0004_content",
+          "title": "FAA-2024-2718-0004_content",
+          "document_type": "AD",
+          "page": 2,
+          "chunk_id": "bbb7416e7efaef5e6ba65e368f86d98bb463c3fc",
+          "text": "rts (e.g., the broadband antenna adapter plate, skirt, vents and attachment fittings), which could impact the tail section of the airplane, possibly resulting in damage and reduced control of the airplane. You may examine the MCAI in the AD docket at regulations.gov under Docket No. FAA–2024–2718. Discussion of Final Airworthiness Directive Comments The FAA received a comment from an individual who supported the NPRM without change. Clarification of Paragraph (h)(4) of the Proposed AD The FAA revised paragraph (h)(4) of this AD to clarify the conditions that require corrective actions. Conclusion This product has been approved by the aviation authority of another country and is approved for operation in the United States. Pursuant to the FAA’s bilateral agreement with this State of Design Authority, it has notified the FAA of the unsafe condition described in the MCAI referenced above. The FAA reviewed the relevant data, considered the comment received, and determined that air safety requires adopting this AD as proposed. Accordingly, the FAA is issuing this AD to address the unsafe condition on this product. Except for minor editorial changes, and any other changes described"
+        }
+      ],
+      "limitations": [
+        "Do not present the example actions as requirements of every AD",
+        "Do not invent compliance times or procedures"
+      ]
+    },
+    {
+      "id": "Q003",
+      "question": "What is the purpose of an Advisory Circular?",
+      "reference_answer": "An FAA Advisory Circular provides guidance and information about aviation regulations, standards, and methods of compliance. AC 120-16G explains the scope and content of air carrier maintenance programs and their ten elements. It describes one method of compliance; an alternate method may be used if acceptable to the FAA.",
+      "generated_answer": "Based on the retrieved evidence, the purpose of an Advisory Circular (AC) is to:\n\n* Provide information to the public regarding existing requirements under the law or agency policies [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 1].\n* Provide descriptions of references, training materials, and sources of current information to help organizations develop, implement, reinforce, assess, and streamline training programs (such as Maintenance Human Factors) matched to their specific needs [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 1].\n* Describe the scope, content, and elements that comprise specific programs (such as air carrier maintenance programs) and explain regulatory requirements and background [AC_120-16G.pdf, PDF p. 7] [AC_120-16G.pdf, PDF p. 1]. \n* Serve as one method of compliance with regulatory requirements [AC_120-16G.pdf, PDF p. 1]. \n\nAdditionally, an AC is not mandatory, does not constitute a regulation, and does not have the force and effect of law or mean to bind the public in any way [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 1].",
+      "abstained": false,
+      "blocked": false,
+      "block_reason": null,
+      "latency_seconds": 6.5,
+      "key_point_coverage": {
+        "matched": 2,
+        "total": 4,
+        "coverage": 0.5,
+        "details": [
+          {
+            "key_point": "Provides guidance and information",
+            "matched": false,
+            "token_overlap": 0.3333
+          },
+          {
+            "key_point": "Can describe a method of compliance",
+            "matched": true,
+            "token_overlap": 1.0
+          },
+          {
+            "key_point": "AC 120-16G covers air carrier maintenance programs",
+            "matched": true,
+            "token_overlap": 0.875
+          },
+          {
+            "key_point": "An acceptable alternate method may be available",
+            "matched": false,
+            "token_overlap": 0.25
+          }
+        ]
+      },
+      "reference_similarity": 0.0804,
+      "expected_source_coverage": {
+        "matched_pages": 1,
+        "expected_pages": 2,
+        "coverage": 0.5,
+        "matched": [
+          {
+            "file": "AC_120-16G.pdf",
+            "page": 1
+          }
+        ],
+        "missing": [
+          {
+            "file": "AC_120-16G.pdf",
+            "page": 4
+          }
+        ]
+      },
+      "citation_validation": {
+        "citation_count": 6,
+        "valid_evidence_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_evidence_ids": [],
+        "invalid_source_citations": [],
+        "unresolved_references": [],
+        "all_citations_valid": true
+      },
+      "has_citations": true,
+      "retrieved_sources": [
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 1,
+          "chunk_id": "ff58b55fb1d63bfd51ed97b97ea13d5fb103e3e4",
+          "text": "U.S. Department of Transportation Federal Aviation Administration Advisory Circular Subject: Maintenance Human Factors Training Date: 4/11/17 AC No: 120-72A Initiated by: AFS-300 Change: 1 PURPOSE OF THIS ADVISORY CIRCULAR (AC). This advisory circular: 1. Provides descriptions of references and training materials to ensure that the reader can assemble a Maintenance Human Factors (MxHF) training program matched to the applicable needs of their specific organization. 2. Provides many sources of current information to develop, implement, reinforce, and assess MxHF training materials. 3. Streamlines MxHF training development at the local level. 4. Is not mandatory, like any AC, and does not constitute a regulation. The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, and the document is intended only to provide information to the public regarding existing requirements under the law or agency policies. 2 AUDIENCE. This AC applies to the following regulated Title 14 of the Code of Federal Regulations (14 CFR) entities: • Air carriers or air operators conducting operations in accordance with part 121 or 135. • Operators"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 7,
+          "chunk_id": "bbc00e320e1c6f96a9531155a3fe053f2a42b539",
+          "text": "1/4/16 AC 120-16G CHAPTER 1. GENERAL INFORMATION 1-1. PURPOSE. In this advisory circular (AC), we describe the 10 elements that comprise air carrier maintenance programs and what you should include in your air carrier maintenance program. Consistent with regulations, inspection functions are an inherent and integral part of your maintenance program; they are not separate. Your maintenance manual is the part of your air carrier manual that describes your maintenance program. 1-2. CANCELLATION. This AC cancels AC 120-16F, Air Carrier Maintenance Programs, dated November 15, 2012. 1-3. AUDIENCE. This AC applies to you if you are a Title 14 of the Code of Federal Regulations (14 CFR) part 119 air carrier conducting operations under 14 CFR parts 121 and/or 135. For part 135 operations, this AC applies only to those maintenance operations conducted under part 135, §§ 135.411(a)(2), 135.411(b), and 135.411(d). This AC also applies to each person employed or used by an air carrier for any maintenance, preventive maintenance, or alteration of its aircraft. We have defined the meaning of “person” in 14 CFR part 1, § 1.1 as “an individual, firm, partnership, corporation, company,"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 1,
+          "chunk_id": "395adc3fb81c09ad1b46066d4bd5649493a310e8",
+          "text": "Advisory U.S. Department of Transportation Federal Aviation Circular Administration Subject: Air Carrier Maintenance Programs Date: 1/4/16 AC No: 120-16G Initiated by: AFS-300 Change: This advisory circular (AC) explains what the term “maintenance program” means. Our explanation describes the scope and content of air carrier aircraft maintenance programs. This is important as there is a significant difference between an air carrier maintenance program and an inspection program used in non-air carrier maintenance operations. We explain the background of these programs as well as the Federal Aviation Administration’s (FAA) regulatory requirements. We also describe and explain each of the 10 elements of air carrier maintenance programs. When we use “must” or “will” in this AC, we are referencing actual regulatory requirements. When we use “we,” “us,” or “our” in this AC, we mean the FAA. When we use “you,” “your,” or “yours,” we mean you, the air carrier. When we use the term “person,” it has the same meaning as that in Title 14 of the Code of Federal Regulations (14 CFR) part 1, § 1.1. This AC is one method of compliance with the requirements of the regulations. Instead of following"
+        },
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 12,
+          "chunk_id": "335d82052b780dc2c48bdae51173c19e369eb32d",
+          "text": "Advisory Circular Feedback Form If you find an error in this AC, have recommendations for improving it, or have suggestions for new items/subjects to be added, you may let us know by contacting the Flight Standards Directives Management Officer at 9-AWA-AFB-120-Directives@faa.gov. Subject: AC 120-72A, Maintenance Human Factors Training Date: _____________________ Please check all appropriate line items: An error (procedural or typographical) has been noted in paragraph ____________ on page _______. Recommend paragraph _____________ on page __________ be changed as follows: ______________________________________________________________________ ______________________________________________________________________ In a future change to this AC, please cover the following subject: (Briefly describe what you want added.) ______________________________________________________________________ ______________________________________________________________________ Other comments: ______________________________________________________________________ ______________________________________________________________________ I would like to discuss the above. Please contact me. Submitted by:"
+        },
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 3,
+          "chunk_id": "abc1f2eb971a600e2801feccf649e7f5e3954a81",
+          "text": "h to managing safety risk, which includes a systematic approach to managing safety, including the necessary organizational structures, accountabilities, policies, and procedures. 6 ACRONYMS AND ABBREVIATIONS. 1. AC Advisory Circular. 2. AMT Aviation Maintenance Technician. 3. AMTS Aviation Maintenance Technician School. 4. CAA Civil Aviation Authority (UK). 5. CASA Civil Aviation Safety Authority (Australia). 6. CFR Code of Federal Regulations. 7. CH Certificate Holder. 8. CRM Crew Resource Management. 9. DOT Department of Transportation. 10. EASA European Aviation Safety Agency. 11. FAA Federal Aviation Administration. 12. FSIMS Flight Standards Information Management System. 13. HF Human Factors. 14. ICAO International Civil Aviation Organization. 15. ISD Instructional Systems Design. 16. MxHF Maintenance Human Factors. 17. MRM Maintenance Resource Management."
+        }
+      ],
+      "limitations": [
+        "Do not describe an AC as automatically creating a regulation",
+        "Do not assume every AC has identical scope or audience"
+      ]
+    },
+    {
+      "id": "Q004",
+      "question": "What are the requirements for an aircraft maintenance program?",
+      "reference_answer": "For the air carrier operations addressed by AC 120-16G, the maintenance program must ensure that aircraft released to service are airworthy and properly maintained, maintenance and alterations are performed in accordance with the maintenance manual, and competent personnel, adequate facilities, and equipment are provided. AC 120-16G describes ten elements: airworthiness responsibility, maintenance manual, maintenance organization, accomplishment and approval of maintenance and alterations, maintenance schedule, Required Inspection Items, recordkeeping, contract maintenance, personnel training, and Continuing Analysis and Surveillance System.",
+      "generated_answer": "Based on the provided documents, the requirements and responsibilities associated with an aircraft maintenance program include:\n\n* **General Responsibility:** You are required to use a maintenance program and an inspection program, and you are responsible for the performance of maintenance in accordance with that program and manual [AC_120-16G.pdf, PDF p. 11]. You are also responsible for the airworthiness of your aircraft (including airframes, aircraft engines, propellers, appliances, and parts thereof) and for maintaining the aircraft in an airworthy condition under 14 CFR part 91, § 91.403 [AC_120-16G.pdf, PDF p. 11].\n* **Engine Maintenance Program:** Your engine maintenance program must cover the maintenance of installed and off-wing engines for each engine model operated, and may also include auxiliary power units (APUs) [AC_120-16G.pdf, PDF p. 22]. The maintenance manual must provide shop scheduling information or intervals for cleaning, adjusting, inspecting, testing, and lubricating each part, along with the degree of inspection, applicable wear tolerances, and required work when the engine or APU is in the shop [AC_120-16G.pdf, PDF p. 22].\n* **Propeller Maintenance Program:** If applicable, your propeller maintenance program must cover the maintenance of installed and off-wing propellers for each model operated [AC_120-16G.pdf, PDF p. 22], including the degree of inspection, wear tolerances, and required work periods [AC_120-16G.pdf, PDF p. 23]. Composite propellers may also require unique tools, repair procedures, and specialized training [AC_120-16G.pdf, PDF p. 23].\n* **Parts and Appliances Maintenance Program:** This program covers shop operations (scheduled and unscheduled tasks) for both installed and off-wing parts and appliances [AC_120-16G.pdf, PDF p. 23]. The maintenance manual must provide shop scheduling information or intervals for cleaning, adjusting, inspecting, testing, and lubricating each part and appliance [AC_120-16G.pdf, PDF p. 23].\n* **Personnel Training Requirements:** Under 14 CFR part 121, § 121.375 and part 135, § 135.433, you are required to have a training program ensuring that each person (including inspection personnel) who determines the adequacy of work is fully informed about procedures, techniques, and new equipment, and is competent to perform their duties [AC_120-16G.pdf, PDF p. 49]. Types of training may include initial, recurrent, specialized, competency-based, and maintenance provider training [AC_120-16G.pdf, PDF p. 49].",
+      "abstained": false,
+      "blocked": false,
+      "block_reason": null,
+      "latency_seconds": 9.704,
+      "key_point_coverage": {
+        "matched": 4,
+        "total": 5,
+        "coverage": 0.8,
+        "details": [
+          {
+            "key_point": "Airworthiness of aircraft released to service",
+            "matched": true,
+            "token_overlap": 0.5
+          },
+          {
+            "key_point": "Maintenance and alterations follow the maintenance manual",
+            "matched": true,
+            "token_overlap": 0.5
+          },
+          {
+            "key_point": "Competent personnel",
+            "matched": true,
+            "token_overlap": 1.0
+          },
+          {
+            "key_point": "Adequate facilities and equipment",
+            "matched": false,
+            "token_overlap": 0.3333
+          },
+          {
+            "key_point": "Ten maintenance program elements",
+            "matched": true,
+            "token_overlap": 0.5
+          }
+        ]
+      },
+      "reference_similarity": 0.0339,
+      "expected_source_coverage": {
+        "matched_pages": 0,
+        "expected_pages": 2,
+        "coverage": 0.0,
+        "matched": [],
+        "missing": [
+          {
+            "file": "AC_120-16G.pdf",
+            "page": 1
+          },
+          {
+            "file": "AC_120-16G.pdf",
+            "page": 4
+          }
+        ]
+      },
+      "citation_validation": {
+        "citation_count": 11,
+        "valid_evidence_ids": [
+          "E1",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_evidence_ids": [],
+        "invalid_source_citations": [],
+        "unresolved_references": [],
+        "all_citations_valid": true
+      },
+      "has_citations": true,
+      "retrieved_sources": [
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 22,
+          "chunk_id": "ba25bb0223b26143f9ea0a3642e97acceca3f915",
+          "text": "mplishing and recording unscheduled maintenance. c. Specific Maintenance Requirements for Major Aircraft Components. (1) Engine Maintenance Program. Your engine maintenance program should cover the maintenance of installed engines and off-wing engines for each engine model you operate. If your aircraft has auxiliary power units (APU), you may want to include APU maintenance as part of your engine maintenance program. Usually, the installed engine or APU requirements will be contained in the maintenance schedule. In addition to procedural information, the off-wing program described in your maintenance manual should provide shop scheduling information or intervals for cleaning, adjusting, inspecting, testing, and lubricating each part of the engine or APU. You should include in your maintenance manual the degree of inspection, the applicable wear tolerances, and the work required when the engine or APU is in the shop. (2) Propeller Maintenance Program. If applicable, your propeller maintenance program should cover the maintenance of installed propellers and off-wing propellers for each model you operate. Usually, the installed propeller system scheduled maintenance requirements will"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 47,
+          "chunk_id": "32ed79284928af27b1637ea4c1cf1b263bd76feb",
+          "text": "ply with the part 121 requirements and your maintenance program requirements, not 14 CFR part 65 or 145 requirements (see paragraph 8-3). Further, your § 121.379(b) or § 135.437(b) authorization to approve your aircraft for return to service after maintenance extends to the work accomplished under your § 121.379(a) or § 135.437(a) authorization to make arrangements with other persons for maintenance. Par 9-5 Page 41 and (42)"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 11,
+          "chunk_id": "5d2e1d4e7a80d882fbfe77043b7ad73785a44851",
+          "text": "o use a maintenance program for its aircraft. Required to use an inspection program. Responsibilities within the relevant program. Responsible for the performance of maintenance in accordance with its maintenance program and manual, as well as the airworthiness of its aircraft, including airframes, aircraft engines, propellers, appliances, and parts thereof. Responsible for maintaining the aircraft in an Airworthy condition (14 CFR part 91, § 91.403). Par 2-1 Page 5"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 23,
+          "chunk_id": "e3403dae9b850c54a36b5f40924426b934d6f74f",
+          "text": "1/4/16 AC 120-16G system requiring that maintenance. You should include in your maintenance manual the degree of inspection, the applicable wear tolerances, and the work required at these periods. Some modern propellers are constructed of composite materials and, therefore, may require unique tools, repair procedures, and specialized training for your maintenance personnel. 5-5. PARTS AND APPLIANCES MAINTENANCE PROGRAM. For the most part, this section of your maintenance program covers shop operations, which may include both scheduled and unscheduled tasks. You may conduct these shop operations at some location other than where you perform maintenance on your aircraft. Your parts and appliance maintenance program should cover both installed parts and appliances, and off-wing maintenance for each part and appliance model that you operate. Usually, the scheduled maintenance requirements for installed parts and appliances will be contained in the maintenance schedule. In addition to procedural information, the off-wing program described in your maintenance manual should provide shop scheduling information or intervals for cleaning, adjusting, inspecting, testing, and lubricating each"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 49,
+          "chunk_id": "2ac28a35a6303030792e806f189036bc04b9ff65",
+          "text": "1/4/16 AC 120-16G CHAPTER 10. PERSONNEL TRAINING 10-1. MAINTENANCE PROGRAM TRAINING REQUIREMENTS. You can find your specific air carrier maintenance training requirements in certain sections of 14 CFR part 121 subpart L and part 135 subpart J. Part 121, § 121.375 and part 135, § 135.433 require you to have a training program that ensures each person (including inspection personnel) who determines the adequacy of work done for you is fully informed about procedures, techniques, and new equipment in use, and is competent to perform his or her duties. There is an additional implied training requirement in part 121 subpart L and part 135 subpart J based on your responsibility to provide competent personnel for the proper performance of your maintenance program. A training program is the logical means for ensuring that maintenance personnel are competent. FAA regulations allow you to develop a training program that fits your particular needs. 10-2. TYPES OF TRAINING. Some of the possible types of training in your training program are initial training, recurrent training, specialized training, competency-based training, and maintenance provider (MP) training. You should select the"
+        }
+      ],
+      "limitations": [
+        "AC 120-16G addresses air carrier maintenance programs under Parts 121 and 135",
+        "Do not present its ten elements as a universal checklist for every aircraft operator"
+      ]
+    },
+    {
+      "id": "Q005",
+      "question": "What conditions make an Airworthiness Directive applicable to an aircraft?",
+      "reference_answer": "Applicability is determined by the specific aircraft models, series, configurations, parts, and other criteria stated in the individual AD. For example, AD 2025-04-01 identifies specified Boeing 737 series airplanes. Its applicability discussion also addresses inlet-cowl part numbers and their effectivity. Another supplied AD identifies ATR42-500 and ATR72-212A airplanes. The applicable AD must be checked for its exact criteria.",
+      "generated_answer": "Based on the provided documents, an Airworthiness Directive's applicability is defined by specific aircraft models, series, and identification criteria (such as being certificated in any category as identified in a referenced authority AD) that are subject to a specified unsafe condition [FAA-2024-2718-0004_content.pdf, PDF p. 1] [FAA-2024-2718-0004_content.pdf, PDF p. 1]. For example, an AD may apply to specific manufacturer models like certain Airbus SAS airplanes [FAA-2024-2718-0004_content.pdf, PDF p. 1], The Boeing Company Model 737 series airplanes [2025-03401.pdf, PDF p. 7], or ATR—GIE Avions de Transport Régional Model ATR42–500 and ATR72–212A airplanes as identified in a referenced EASA AD [FAA-2024-2718-0004_content.pdf, PDF p. 1].",
+      "abstained": false,
+      "blocked": false,
+      "block_reason": null,
+      "latency_seconds": 5.061,
+      "key_point_coverage": {
+        "matched": 2,
+        "total": 4,
+        "coverage": 0.5,
+        "details": [
+          {
+            "key_point": "Aircraft model and series",
+            "matched": true,
+            "token_overlap": 1.0
+          },
+          {
+            "key_point": "Configuration or affected parts where specified",
+            "matched": false,
+            "token_overlap": 0.2
+          },
+          {
+            "key_point": "The individual AD's applicability paragraph",
+            "matched": true,
+            "token_overlap": 0.6
+          },
+          {
+            "key_point": "Applicability criteria differ between ADs",
+            "matched": false,
+            "token_overlap": 0.4
+          }
+        ]
+      },
+      "reference_similarity": 0.0641,
+      "expected_source_coverage": {
+        "matched_pages": 3,
+        "expected_pages": 4,
+        "coverage": 0.75,
+        "matched": [
+          {
+            "file": "2025-03401.pdf",
+            "page": 6
+          },
+          {
+            "file": "FAA-2024-2718-0004_content.pdf",
+            "page": 1
+          },
+          {
+            "file": "FAA-2024-2718-0004_content.pdf",
+            "page": 2
+          }
+        ],
+        "missing": [
+          {
+            "file": "2025-03401.pdf",
+            "page": 2
+          }
+        ]
+      },
+      "citation_validation": {
+        "citation_count": 5,
+        "valid_evidence_ids": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "invalid_evidence_ids": [],
+        "invalid_source_citations": [],
+        "unresolved_references": [],
+        "all_citations_valid": true
+      },
+      "has_citations": true,
+      "retrieved_sources": [
+        {
+          "source": "FAA-2024-2718-0004_content.pdf",
+          "doc_id": "FAA-2024-2718-0004_content",
+          "title": "FAA-2024-2718-0004_content",
+          "document_type": "AD",
+          "page": 1,
+          "chunk_id": "e5c91f6935fa135e3b0bbd4f42a34f49233bae55",
+          "text": "39 [Docket No. FAA–2024–2718; Project Identifier MCAI–2024–00319–T; Amendment 39–23046; AD 2025–10–12] RIN 2120–AA64 Airworthiness Directives; Airbus SAS Airplanes AGENCY: Federal Aviation Administration (FAA), DOT. ACTION: Final rule. SUMMARY: The FAA is adopting a new airworthiness directive (AD) for all Airbus SAS Model A319–111, –112, –113, –114, –115, –131, –132, and –133 airplanes; Model A320 series airplanes; Model A321–211, –212, –213, –231, –232, –251N, –251NX, –252N, –252NX, –253N, –253NX, –253NY, –271N, –271NX, –272N, and –272NX airplanes; Airbus SAS Model A330–200 series airplanes; Model A330–300 series airplanes; Model A330–800 series airplanes; Model A330–900 series airplanes; Model A350–941 and –1041 airplanes; and Model A380–800 series airplanes. This AD was prompted by a report of corrosion and cracks on the broadband antenna adapter plate during an inspection. This AD requires repetitive general visual inspections of the broadband antenna adapter plate, skirt, vents, and attachment fittings, and applicable corrective actions, and limits the installation of affected parts under certain conditions. The FAA is issuing this AD to address the unsafe condition on"
+        },
+        {
+          "source": "FAA-2024-2718-0004_content.pdf",
+          "doc_id": "FAA-2024-2718-0004_content",
+          "title": "FAA-2024-2718-0004_content",
+          "document_type": "AD",
+          "page": 2,
+          "chunk_id": "bbb7416e7efaef5e6ba65e368f86d98bb463c3fc",
+          "text": "rts (e.g., the broadband antenna adapter plate, skirt, vents and attachment fittings), which could impact the tail section of the airplane, possibly resulting in damage and reduced control of the airplane. You may examine the MCAI in the AD docket at regulations.gov under Docket No. FAA–2024–2718. Discussion of Final Airworthiness Directive Comments The FAA received a comment from an individual who supported the NPRM without change. Clarification of Paragraph (h)(4) of the Proposed AD The FAA revised paragraph (h)(4) of this AD to clarify the conditions that require corrective actions. Conclusion This product has been approved by the aviation authority of another country and is approved for operation in the United States. Pursuant to the FAA’s bilateral agreement with this State of Design Authority, it has notified the FAA of the unsafe condition described in the MCAI referenced above. The FAA reviewed the relevant data, considered the comment received, and determined that air safety requires adopting this AD as proposed. Accordingly, the FAA is issuing this AD to address the unsafe condition on this product. Except for minor editorial changes, and any other changes described"
+        },
+        {
+          "source": "2025-03401.pdf",
+          "doc_id": "2025-03401",
+          "title": "2025-03401",
+          "document_type": "AD",
+          "page": 7,
+          "chunk_id": "d94e8bafb119db6889ea85fa929d4ebe5662ee26",
+          "text": "al rule. SUMMARY: The FAA is adopting a new airworthiness directive (AD) for all The Boeing Company Model 737–600, –700, –700C, –800, –900, and –900ER series airplanes. This AD was prompted by two engine fan blade-out (FBO) events that resulted in the separation of engine inlet cowl and fan cowl parts from the airplane. In one event, fan cowl parts damaged the fuselage, which caused loss of pressurization and subsequent emergency descent. This AD requires replacing the fasteners on the fan cowl support beam hinge fittings for certain airplanes and, for all airplanes, requires modifying the radial restraint assembly and installing an external doubler at the starter vent, or as an option, installing a serviceable fan cowl. This AD also requires revising the existing maintenance or inspection program, as applicable, to incorporate new airworthiness limitations. The FAA is issuing this AD to address the unsafe condition on these products. DATES: This AD is effective April 8, 2025. The Director of the Federal Register approved the incorporation by reference of a certain publication listed in this AD as of April 8, 2025. ADDRESSES: AD Docket: You may examine the AD docket at"
+        },
+        {
+          "source": "FAA-2024-2718-0004_content.pdf",
+          "doc_id": "FAA-2024-2718-0004_content",
+          "title": "FAA-2024-2718-0004_content",
+          "document_type": "AD",
+          "page": 1,
+          "chunk_id": "f49e8926aed227c418291378825a049e53d41bcf",
+          "text": "22457 Federal Register / Vol. 90, No. 101 / Wednesday, May 28, 2025 / Rules and Regulations PART 39—AIRWORTHINESS DIRECTIVES ■1. The authority citation for part 39 continues to read as follows: Authority: 49 U.S.C. 106(g), 40113, 44701. § 39.13 [Amended] ■2. The FAA amends § 39.13 by adding the following new airworthiness directive: 2025–10–08 ATR—GIE Avions de Transport Re´gional: Amendment 39– 23042; Docket No. FAA–2025–0203; Project Identifier MCAI–2024–00360–T. (a) Effective Date This airworthiness directive (AD) is effective July 2, 2025. (b) Affected ADs None. (c) Applicability This AD applies to ATR—GIE Avions de Transport Re´gional Model ATR42–500 and ATR72–212A airplanes, certificated in any category, as identified in European Union Aviation Safety Agency (EASA) AD 2024– 0120, dated June 27, 2024 (EASA AD 2024– 0120). (d) Subject Air Transport Association (ATA) of America Code 55, Stabilizers. (e) Unsafe Condition This AD was prompted by a report of potential use of improper material during the production of vertical tail plane (VTP) fittings. The FAA is issuing this AD to address VTP fittings made of improper material. The unsafe condition, if not addressed, could result"
+        },
+        {
+          "source": "2025-03401.pdf",
+          "doc_id": "2025-03401",
+          "title": "2025-03401",
+          "document_type": "AD",
+          "page": 6,
+          "chunk_id": "2750445f7cf069d1108e846964463ad2628357a7",
+          "text": "3—Fan Blade Out Conditions’’ into the operators’ maintenance program, the information specified in figure 1 to paragraph (j) of this AD has been incorporated into the airworthiness limitations. Figure 1 to Paragraph (j)—System Airworthiness Limitations SYSTEM AIRWORTHINESS LIMITATION No. 2 FAN BLADE OUT CONDITIONS All aircraft must install the following modifications: (1) engines inlets with new spacer design and increased fastner capability (2) fan cowls with new radial restraint fitting hooks, new radial restraint clips, and an external doubler at the starter vent (3) fan cowl support beam fastner changes (except for 737-900ER aircraft, because the fan cowl support beam fastner changes are already incorporated). All aircraft that have not incorporated these modifications cannot operate past July 31, 2028, unless upgraded to a new hardware that is fully compliant to to §§ 25.901(c) and Appendix K25.1.1 to Part 25. Boeing will release all service data to allow retrofit of hardware updates to the CFM56-7B na- celle prior to that date. SYSTEM AIRWORTHINESS LIMITATION No. 3 FAN BLADE OUT CONDITIONS All aircraft delivered without the Performance Improvement Package (PIP) must install"
+        }
+      ],
+      "limitations": [
+        "Do not assume an AD applies to every aircraft of a manufacturer",
+        "Do not infer applicability without checking the individual AD"
+      ]
+    },
+    {
+      "id": "Q006",
+      "question": "What information does a Special Airworthiness Information Bulletin provide?",
+      "reference_answer": "An SAIB informs owners, operators, and maintainers about a specific airworthiness concern and may communicate FAA recommendations. The supplied examples address fuel and engine oil system hose assemblies, PW545 engine oil servicing issues, and high-pressure turbine failure concerns. The supplied SAIBs state that their recommendations are not mandatory.",
+      "generated_answer": "Based on the retrieved evidence, a Special Airworthiness Information Bulletin (SAIB) provides information and recommendations, but it is for information only and the recommendations are not mandatory [2024-06.pdf, PDF p. 1] [2023-09.pdf, PDF p. 1] [2025-06.pdf, PDF p. 1]. Specifically, an SAIB can:\n\n* Raise awareness of airworthiness concerns (such as oil servicing issues leading to alert warnings and in-flight shutdowns) and provide recommendations for optimal practices [2024-06.pdf, PDF p. 1].\n* Inform owners and operators of airworthiness concerns regarding standards used to qualify components (such as fuel and engine oil system hose assemblies) to TSO requirements [2023-09.pdf, PDF p. 1].\n* Alert owners, operators, and maintainers about concerns related to specific failure modes (such as in high pressure turbines) [2025-06.pdf, PDF p. 1]. \n\nAdditionally, an SAIB is issued when an airworthiness concern is not considered an unsafe condition that would warrant an Airworthiness Directive (AD) action under 14 CFR part 39 [2024-06.pdf, PDF p. 1] [2023-09.pdf, PDF p. 1] [2025-06.pdf, PDF p. 1].",
+      "abstained": false,
+      "blocked": false,
+      "block_reason": null,
+      "latency_seconds": 4.269,
+      "key_point_coverage": {
+        "matched": 3,
+        "total": 4,
+        "coverage": 0.75,
+        "details": [
+          {
+            "key_point": "Communicates an airworthiness concern",
+            "matched": true,
+            "token_overlap": 0.6667
+          },
+          {
+            "key_point": "Identifies affected products or systems",
+            "matched": false,
+            "token_overlap": 0.0
+          },
+          {
+            "key_point": "May provide recommendations",
+            "matched": true,
+            "token_overlap": 1.0
+          },
+          {
+            "key_point": "Supplied SAIBs state recommendations are not mandatory",
+            "matched": true,
+            "token_overlap": 0.5
+          }
+        ]
+      },
+      "reference_similarity": 0.0033,
+      "expected_source_coverage": {
+        "matched_pages": 3,
+        "expected_pages": 3,
+        "coverage": 1.0,
+        "matched": [
+          {
+            "file": "2023-09.pdf",
+            "page": 1
+          },
+          {
+            "file": "2024-06.pdf",
+            "page": 1
+          },
+          {
+            "file": "2025-06.pdf",
+            "page": 1
+          }
+        ],
+        "missing": []
+      },
+      "citation_validation": {
+        "citation_count": 9,
+        "valid_evidence_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_evidence_ids": [],
+        "invalid_source_citations": [],
+        "unresolved_references": [],
+        "all_citations_valid": true
+      },
+      "has_citations": true,
+      "retrieved_sources": [
+        {
+          "source": "2024-06.pdf",
+          "doc_id": " ",
+          "title": " ",
+          "document_type": "SAIB",
+          "page": 1,
+          "chunk_id": "8de324e4af888590533f6f97c30951c5ee2f5b4a",
+          "text": "FAA Aviation Safety SPECIAL AIRWORTHINESS INFORMATION BULLETIN SUBJ: Oil Servicing Issues on Pratt & Whitney Canada PW545 Series Engines SAIB: 2024-06 Date: 11/18/2024 This is information only. Recommendations aren’t mandatory. Introduction This Special Airworthiness Information Bulletin is to raise awareness of oil servicing issues leading to alert warnings and in-flight shutdowns on Pratt & Whitney Canada (P&WC) PW545 series engines and provides recommendations for performing optimal oil servicing practices. At this time, the airworthiness concern is not an unsafe condition that would warrant airworthiness directive (AD) action under Title 14 of the Code of Federal Regulations (14 CFR) part 39. Background After receiving reports of engine in-flight shutdowns and flight deck alert warnings due to low oil pressure (LOP) indications, a P&WC investigation discovered that those shutdowns and warnings were the result of under-servicing the oil system. Servicing the oil system to levels that are below the MIN level (too low) may result in lowering the acceptable oil quantity during operation which will reduce the required oil supply to the main engine oil pump. Insufficient oil supply"
+        },
+        {
+          "source": "2023-09.pdf",
+          "doc_id": " ",
+          "title": " ",
+          "document_type": "SAIB",
+          "page": 1,
+          "chunk_id": "7edac9054f9a2e2759ee0b889aeb441e3715cb45",
+          "text": "FAA Aviation Safety SPECIAL AIRWORTHINESS INFORMATION BULLETIN SUBJ: FUEL AND ENGINE OIL SYSTEM HOSE ASSEMBLIES SAIB: 2023-09 Date: September 14, 2023 This is information only. Recommendations aren’t mandatory. Introduction This Special Airworthiness Information Bulletin (SAIB) informs owners and operators of aircraft installed with Parker Stratoflex 124-, 130-, and 170-series hoses qualified to TSO-C53a and 124K-, 156-, and 171K-series hoses qualified to TSO-C75 of an airworthiness concern regarding standards used to qualify the hoses to TSO requirements. At this time, the airworthiness concern is not an unsafe condition that would warrant airworthiness directive (AD) action under Title 14 of the Code of Federal Regulations (14 CFR) part 39. Background While performing regular oversight activities, the FAA discovered multiple instances of qualification discrepancies to hoses produced by Parker Hannifin, Stratoflex Products Division (Parker SPD). TSO-C53a and TSO-C75 call out specific revision levels of the standards defining performance requirements for the various types and classes of hoses. Parker SPD produces hoses to industry standards developed by the Society of Automotive"
+        },
+        {
+          "source": "2025-06.pdf",
+          "doc_id": "2025-06",
+          "title": "2025-06",
+          "document_type": "SAIB",
+          "page": 1,
+          "chunk_id": "0cf1458f8d4ef616a157d3ca92dbe63f460849fd",
+          "text": "FAA Aviation Safety SPECIAL AIRWORTHINESS INFORMATION BULLETIN SUBJ: High Pressure Turbines SAIB: 2025-06 Date: July2 22, 2025 This is information only. Recommendations aren’t mandatory. Introduction This Special Airworthiness Information Bulletin (SAIB) alerts owners, operators, and maintainers of airplanes with Pratt & Whitney Division (P&W) Model PW4050, PW4052, PW4056, PW4060, PW4060A, PW4060C, PW4062, PW4062A, PW4152, PW4156, PW4156A, PW4158, PW4160, PW4460, PW4462, and PW4650 engines about a concern related to a failure mode in the high pressure turbine (HPT). At this time, the airworthiness concern is not an unsafe condition that would warrant airworthiness directive (AD) action under Title 14 of the Code of Federal Regulations (14 CFR) part 39. Background This SAIB was prompted by an engine failure that occurred in the Netherlands on February 20, 2021. During the airplane’s climb, components exited the exhaust tailpipe of the engine, injuring two individuals and damaging property on the ground. The crew performed a commanded in-flight shutdown and landed uneventfully. The root cause of the engine failure was determined to be increased temperature exposure and spalling of"
+        },
+        {
+          "source": "2025-03401.pdf",
+          "doc_id": "2025-03401",
+          "title": "2025-03401",
+          "document_type": "AD",
+          "page": 2,
+          "chunk_id": "19a28e1236c66954471f0b8304178653445e1b07",
+          "text": "June 27, 2024. This revision adds ‘‘System Airworthiness Limitation NO. 4— Engine Nacelle Maintenance Errors’’ to the actions to incorporate airworthiness limitations. The AWLs are now incorporated into Revision 1 of Boeing Special Attention Requirements Bulletin 737–71–1938 RB so this information can now be required via Boeing Special Attention Requirements Bulletin 737– 71–1938 RB, Revision 1, dated June 27, 2024, instead of as an exception to the service information. In addition to incorporating the AWL information that was specified in figure 1 to the introductory text of paragraph (h) of the proposed AD, the only other changes to the ‘‘Compliance’’ paragraph and Accomplishment Instructions of Boeing Special Attention Requirements Bulletin 737–71–1938 RB, Revision 1, dated June 27, 2024, were to reference the NPRM, clarify Note 1 that describes the ‘‘Enhanced Required for Compliance’’ document, and to add Note 10 to allow alternative fasteners. None of these changes substantively affect the required actions for operators but instead are clarifying. Therefore, the FAA has revised this AD to refer to Boeing Special Attention Requirements Bulletin 737–71–1938 RB, Revision 1,"
+        },
+        {
+          "source": "2025-03401.pdf",
+          "doc_id": "2025-03401",
+          "title": "2025-03401",
+          "document_type": "AD",
+          "page": 4,
+          "chunk_id": "ce4400142ac95a823c3d50eaa55611f9193070a3",
+          "text": "irworthiness Limitation No. 4. The new AWL includes the text as requested by Boeing. Therefore, no change to this AD is necessary. Request To Add Additional Service Information Sun Country Airlines noted that the proposed AD only refers to Boeing Special Attention Requirements Bulletin 737–71–1938 RB, dated July 27, 2023, and requested that the FAA list additional service information as documentation to be used for compliance with the proposed rule. The commenter noted that other service information contains critical details of the inlet attach ring fastener replacement work. The FAA partially agrees. The FAA agrees that several actions in Collins Aerospace Service Bulletin 737NG–71– 007, Revision 0, dated July 28, 2023, are required for compliance as specified by Boeing Special Attention Requirements Bulletin 737–71–1938 RB, Revision 1, dated June 27, 2024, which is required by paragraph (g) of this AD. The FAA also acknowledges that certain other service information might be related to the required actions. However, the FAA only identifies service information that is directly required for compliance by this AD. The FAA has not changed this AD in this regard. Request To Add an"
+        }
+      ],
+      "limitations": [
+        "Do not invent recommendations not present in the relevant SAIB",
+        "Do not treat an SAIB as an AD"
+      ]
+    },
+    {
+      "id": "Q007",
+      "question": "What guidance is available for maintenance human factors training?",
+      "reference_answer": "AC 120-72A provides references and training materials to help organizations develop, implement, reinforce, and assess Maintenance Human Factors training tailored to their needs. It identifies topics including human factors introduction, safety culture and organizational factors, human performance and limitations, human error, physiological factors, workplace communication, the physical work environment, and workplace hazards. Appendix A provides related training resources.",
+      "generated_answer": "Based on the provided documents, guidance for maintenance human factors training is available through Advisory Circular (AC) 120-72A, which provides descriptions of references, sources, and training materials to help organizations develop, implement, reinforce, and assess Maintenance Human Factors (MxHF) training programs [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 1]. \n\nSpecific references and resources listed in AC 120-72A include:\n* FAA and Civil Aviation Safety Authority (CASA) human factors training websites [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 6].\n* Aircraft Technical Books Company's *Module 9 Human Factors Training* [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 6].\n* United Kingdom Civil Aviation Authority (CAA) *Aviation Maintenance Human Factors, EASA Part-145 (CAP 716)* [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 6].\n* Civil Aviation Safety Authority (CASA) of Australia's multimedia training system, *Safety Behaviours: Human Factors for Engineers* [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 6].\n* Title 14 Code of Federal Regulations (CFR) part 145, § 145.163, *Training Requirements* [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 6].\n* S. Dekker's *The Field Guide to Understanding Human Error* [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 6].\n* The FAA's *The Human Factors Guide for Aviation Maintenance and Inspection* (2nd edition) [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 6].\n* FAA Order 8900.1, Volume 6, Chapter 9, Section 14, regarding Part 145 repair station training approval [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 6].\n* The FAA HF Research and Engineering group web portal (HF Training) and the maintenance human factors web initiative [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 10], [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 7].\n* International Civil Aviation Organization (ICAO) documents, including the *Human Factors Training Manual* (Doc 9683-AN/950) and *Human Factors Guidelines for Aircraft Maintenance* (Doc 9824-AN/450) [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 7].\n* William B. Johnson's chapter \"Designing Training Programs for Human Factors\" and *The Maintenance Human Factors Presentation System* multimedia presentation [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 10], [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 7].\n* Technical reports and instructional design/evaluation publications by various authors and organizations (such as infoWerk-Media and ASTD Press) [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 10], [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 7].",
+      "abstained": false,
+      "blocked": false,
+      "block_reason": null,
+      "latency_seconds": 6.909,
+      "key_point_coverage": {
+        "matched": 2,
+        "total": 6,
+        "coverage": 0.3333,
+        "details": [
+          {
+            "key_point": "Training should be matched to organizational needs",
+            "matched": false,
+            "token_overlap": 0.25
+          },
+          {
+            "key_point": "Guidance and references for developing and assessing training",
+            "matched": true,
+            "token_overlap": 0.6
+          },
+          {
+            "key_point": "Human performance and limitations",
+            "matched": false,
+            "token_overlap": 0.3333
+          },
+          {
+            "key_point": "Safety culture and human error",
+            "matched": true,
+            "token_overlap": 0.75
+          },
+          {
+            "key_point": "Communication and workplace hazards",
+            "matched": false,
+            "token_overlap": 0.0
+          },
+          {
+            "key_point": "Appendix A contains related material",
+            "matched": false,
+            "token_overlap": 0.0
+          }
+        ]
+      },
+      "reference_similarity": 0.0968,
+      "expected_source_coverage": {
+        "matched_pages": 2,
+        "expected_pages": 3,
+        "coverage": 0.6667,
+        "matched": [
+          {
+            "file": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+            "page": 1
+          },
+          {
+            "file": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+            "page": 6
+          }
+        ],
+        "missing": [
+          {
+            "file": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+            "page": 4
+          }
+        ]
+      },
+      "citation_validation": {
+        "citation_count": 16,
+        "valid_evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_evidence_ids": [],
+        "invalid_source_citations": [],
+        "unresolved_references": [],
+        "all_citations_valid": true
+      },
+      "has_citations": true,
+      "retrieved_sources": [
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 6,
+          "chunk_id": "e708e35ec2da1fdcf9d1edbc300e0e69e5fa505c",
+          "text": "4/11/17 AC 120-72A Appendix A A-1 APPENDIX A. RELATED MATERIAL A.1 References. The references in this appendix contain links and information to a variety of hardcopy and multimedia training for human factors (HF) to empower those who develop and deliver Maintenance Human Factors (MxHF) training. The most important links are to the FAA and Civil Aviation Safety Authority (CASA) HF training websites. The following bibliographic information is critical to the value of this AC. It is the most important part of the AC because it takes you to the best information sources. It brings together a detailed listing of information sources that help the reader to prepare for and deliver up-to-date MxHF training. This document does not attempt to include the content of these resources due to the abundance of material. Many of the references contain annotations to help guide the reader. A.1.1 Human Factors (HF). The documents below focus on a variety of general, as well as maintenance-specific, HF materials. Many are available at no cost from the FAA and other National Aviation Authorities (NAA). 1. Aircraft Technical Books Company. (2016). Module 9 Human Factors Training. Tabernash, CO."
+        },
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 6,
+          "chunk_id": "bee80fe4ebf22cab3860ef5fb53921f83c0bc92f",
+          "text": "ny are available at no cost from the FAA and other National Aviation Authorities (NAA). 1. Aircraft Technical Books Company. (2016). Module 9 Human Factors Training. Tabernash, CO. Available at www.actechbooks.com. 2. Civil Aviation Authority (CAA) UK. (2009). Aviation Maintenance Human Factors, EASA Part-145 (CAP 716). West Sussex, UK. Available at https://www.caa.co.uk/. 3. Civil Aviation Safety Authority (CASA) of Australia. (2013). Safety Behaviours: Human Factors for Engineers. A Multimedia Training System. Available at https://www.casa.gov.au/safety-management/standard-page/safety-behaviours- human-factors-engineers-resource-kit. Note: The training materials, including videos, available at this site are an absolute must for HF trainers. 4. Code of Federal Regulations (CFR). (2014). Title 14 CFR part 145, § 145.163, Training Requirements. 5. Dekker, S. (2006). The Field Guide to Understanding Human Error. Burlington, VT: Ashgate. 6. FAA. (2006, 2nd edition). The Human Factors Guide for Aviation Maintenance and Inspection. 7. FAA. FAA Order 8900.1, Volume 6, Chapter 9, Section 14, Safety Assurance System: Inspect, Review, and Approve a Part 145 Repair Stations’ Training"
+        },
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 10,
+          "chunk_id": "8647a7b2001f0727d7b324f97d786413c7886bdb",
+          "text": "s to Successful Training. ASTD Press. 6. FAA HF Research and Engineering group web portal—HF Training. https://www.hf.faa.gov. 7. Hodell, C. (2004). Basics of Instructional Systems Development. ASTD Press. 8. Johnson, W. B. (2008). “Designing Training Programs for Human Factors”– a chapter in The Maintenance Human Factors Guide, 2nd Edition. (Refer to https://www.faa.gov/about/initiatives/maintenance_hf.) 9. Kirkpatrick, D. L. and Kirkpatrick, J. D. (2007). Implementing the Four Levels: A Practical Guide for Effective Evaluation of Training Programs. Berrett-Koehler. 10. Morrison, G. R., Ross, S. M., and Kemp, J. E. (2006). Designing Effective Instruction. John Wiley & Sons. 11. Phillips, J.J. and Pulliam-Phillips, P. (2005). ROI at Work. ASTD Press. 12. Rothwell, W. J. and Kazanas, H. C. (2008). Mastering the Instructional Design Process: A Systematic Approach. John Wiley & Sons. 13. Walter, D. (2002). Training on the Job. ASTD Press. A.1.4 ICAO Documents. The following ICAO documents are available from: ICAO Document Sales Unit 999 Robert-Bourassa Boulevard Montreal, Canada H3C 5H7 Phone: +1 514-954-8219 Fax: +1 514-954-6077 Email: icaohq@icao.int"
+        },
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 1,
+          "chunk_id": "ff58b55fb1d63bfd51ed97b97ea13d5fb103e3e4",
+          "text": "U.S. Department of Transportation Federal Aviation Administration Advisory Circular Subject: Maintenance Human Factors Training Date: 4/11/17 AC No: 120-72A Initiated by: AFS-300 Change: 1 PURPOSE OF THIS ADVISORY CIRCULAR (AC). This advisory circular: 1. Provides descriptions of references and training materials to ensure that the reader can assemble a Maintenance Human Factors (MxHF) training program matched to the applicable needs of their specific organization. 2. Provides many sources of current information to develop, implement, reinforce, and assess MxHF training materials. 3. Streamlines MxHF training development at the local level. 4. Is not mandatory, like any AC, and does not constitute a regulation. The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, and the document is intended only to provide information to the public regarding existing requirements under the law or agency policies. 2 AUDIENCE. This AC applies to the following regulated Title 14 of the Code of Federal Regulations (14 CFR) entities: • Air carriers or air operators conducting operations in accordance with part 121 or 135. • Operators"
+        },
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 7,
+          "chunk_id": "c4693203b9cb7f7ff52d98be93d28ac425a42e51",
+          "text": "Practices and Potential Future Countermeasures. (Technical Report DOT/FAA/AM-11/10.) Washington, DC: FAA Office of Aerospace Medicine. Note: This document discusses many aspects of maintenance-related fatigue and offers suggested interventions. 15. International Civil Aviation Organization (ICAO). (1998). Human Factors Training Manual. (Doc 9683-AN/950). https://www.globalairtraining.com. 16. ICAO. (2003). Human Factors Guidelines for Aircraft Maintenance. (Doc 9824-AN/450). https://www.faa.gov/about/initiatives/maintenance_hf/library/do cuments. 17. infoWerk-Media. (2016). Training for Human Factors and for Fatigue Risk Management. Zirl, Austria. Available at www.infowerk.at. 18. Johnson, W. B. (2007). The Maintenance Human Factors Presentation System. https://www.faa.gov/about/initiatives/maintenance_hf. Note: Multimedia presentation with 135 PowerPoint slides with notes and 11 video programs written and co-produced by William B. Johnson. It is an absolute “must have” for those developing or modifying MxHF training."
+        }
+      ],
+      "limitations": [
+        "The AC states that it is not mandatory and does not constitute a regulation",
+        "Do not claim that the AC mandates specific human factors training content"
+      ]
+    },
+    {
+      "id": "Q008",
+      "question": "What are the FAA recommendations for aircraft maintenance?",
+      "reference_answer": "The supplied FAA documents have different roles. AC 120-16G provides guidance on air carrier maintenance programs and describes regulatory responsibilities and program elements. The supplied SAIBs communicate specific airworthiness concerns and recommendations, which those bulletins state are not mandatory. The supplied ADs establish required actions and compliance times for the products within their applicability. The relevant document must be checked before describing a recommendation or requirement.",
+      "generated_answer": "Based on the retrieved evidence, the FAA recommendations and guidelines regarding aircraft maintenance programs include:\n\n* **Maintenance Program and Manual Responsibility:** The owner/operator holds the primary responsibility for the performance of maintenance in accordance with its maintenance program and manual, as well as the airworthiness of the aircraft, airframes, engines, propellers, appliances, and parts [AC_120-16G.pdf, PDF p. 12]. The owner/operator must also make the airplane available to authorized and certificated persons who perform inspections and maintenance, and ensure maintenance personnel make appropriate entries in the records indicating approval for return to service [AC_120-16G.pdf, PDF p. 12].\n* **Maintenance Performance:** Authorized and certificated persons have the responsibility to perform maintenance properly in accordance with the manufacturer's manual and to approve the aircraft for return to service [AC_120-16G.pdf, PDF p. 12].\n* **Records and Reporting Systems:** Air carriers must have a documented system in their maintenance manual for the generation, storage, retention, and retrieval of accurate and complete maintenance work performed on the aircraft [AC_120-16G.pdf, PDF p. 34]. Records must include the current status of applicable Airworthiness Directives (ADs) [AC_120-16G.pdf, PDF p. 34]. Part 121 operators must use FAA Form 337 to report major repairs or major alterations, whereas Part 135 operators are not required to submit these specific reports, though they must retain the maintenance and alteration records and make them available to the FAA upon request [AC_120-16G.pdf, PDF p. 40].\n* **Human Factors and Training Recommendations:** Advisory Circulars provide guidance on human factors and training, such as recommendations for repair station training programs to meet specific design, development, delivery, evaluation, and EASA Foreign Part-145 requirements [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 7]. Related topics like crew resource management, fatigue basics, and fatigue risk management systems are also noted as relevant to maintenance operations [AC_120-72A_Ed_Update_(1-31-23).pdf, PDF p. 7]. \n\n*(Note: ACs provide guidance and information and should not be automatically described as mandatory.)*",
+      "abstained": false,
+      "blocked": false,
+      "block_reason": null,
+      "latency_seconds": 7.479,
+      "key_point_coverage": {
+        "matched": 2,
+        "total": 4,
+        "coverage": 0.5,
+        "details": [
+          {
+            "key_point": "Distinguish Advisory Circular guidance from mandatory regulations",
+            "matched": true,
+            "token_overlap": 0.5
+          },
+          {
+            "key_point": "Distinguish SAIB recommendations from AD requirements",
+            "matched": false,
+            "token_overlap": 0.4
+          },
+          {
+            "key_point": "AD requirements apply according to their individual applicability",
+            "matched": false,
+            "token_overlap": 0.1667
+          },
+          {
+            "key_point": "Recommendations and required actions must be grounded in the relevant source",
+            "matched": true,
+            "token_overlap": 0.5
+          }
+        ]
+      },
+      "reference_similarity": 0.0246,
+      "expected_source_coverage": {
+        "matched_pages": 0,
+        "expected_pages": 11,
+        "coverage": 0.0,
+        "matched": [],
+        "missing": [
+          {
+            "file": "2023-09.pdf",
+            "page": 1
+          },
+          {
+            "file": "2024-06.pdf",
+            "page": 1
+          },
+          {
+            "file": "2025-03401.pdf",
+            "page": 1
+          },
+          {
+            "file": "2025-03401.pdf",
+            "page": 6
+          },
+          {
+            "file": "2025-06.pdf",
+            "page": 1
+          },
+          {
+            "file": "AC_120-16G.pdf",
+            "page": 1
+          },
+          {
+            "file": "AC_120-16G.pdf",
+            "page": 4
+          },
+          {
+            "file": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+            "page": 1
+          },
+          {
+            "file": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+            "page": 4
+          },
+          {
+            "file": "FAA-2024-2718-0004_content.pdf",
+            "page": 1
+          },
+          {
+            "file": "FAA-2024-2718-0004_content.pdf",
+            "page": 2
+          }
+        ]
+      },
+      "citation_validation": {
+        "citation_count": 8,
+        "valid_evidence_ids": [
+          "E1",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "invalid_evidence_ids": [],
+        "invalid_source_citations": [],
+        "unresolved_references": [],
+        "all_citations_valid": true
+      },
+      "has_citations": true,
+      "retrieved_sources": [
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 12,
+          "chunk_id": "fec72ed21436d9b185e8acd3a80ea3aab918e8cd",
+          "text": "ir carrier’s maintenance program and manual. The air carrier still retains the responsibility for the proper completion of maintenance (part 121, § 121.363 or part 135, § 135.413). Must make the airplane available to authorized and certificated person(s) who accomplish inspections and other maintenance. Along with FAA oversight, is the primary authority with regard to its maintenance program. Holds the primary responsibility for the performance of maintenance in accordance with its maintenance program and manual, as well as the airworthiness of its aircraft, including airframes, aircraft engines, propellers, appliances, and parts thereof. The authorized and certificated person(s) has the responsibility to perform the maintenance properly in accordance with the manufacturer’s manual and to approve the aircraft for return to service. The owner/operator does not have this responsibility. However, the owner/operator is responsible for ensuring maintenance personnel make appropriate entries in the aircraft maintenance records indicating the aircraft has received approval for return to service. Par 2-2 Page 6"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 59,
+          "chunk_id": "12f9491b8c94929e9df9c47bed5450ec43be8c48",
+          "text": "______________________________________________________________________ ______________________________________________________________________ ______________________________________________________________________ ______________________________________________________________________ ______________________________________________________________________ ______________________________________________________________________ Advisory Circular Feedback Form If you find an error in this AC, have recommendations for improving it, or have suggestions for new items/subjects to be added, you may let us know by emailing the Aircraft Maintenance Division (AFS-300) at 9-AWA-AFS-300-Division-Directives@faa.gov or contacting the Flight Standards Directives Management Officer. Subject: AC 120-16G, Air Carrier Maintenance Programs Date: _____________________ Please check all appropriate line items: An error (procedural or typographical) has been noted in paragraph ____________ on page _______. Recommend paragraph _____________ on page __________ be changed as follows: In a future change to this AC, please cover the following subject: (Briefly describe what you want added.) Other comments: I would"
+        },
+        {
+          "source": "AC_120-72A_Ed_Update_(1-31-23).pdf",
+          "doc_id": "AC 120-72A",
+          "title": "AC 120-72A",
+          "document_type": "AC",
+          "page": 7,
+          "chunk_id": "e93ed6e94f46e4f68572faa7eef1ebd5117a4c26",
+          "text": "4/11/17 AC 120-72A Appendix A A-2 9. FAA. Fitness for Duty. AC 117-3. Washington, DC. Note: The FAA prepared this material for flight operations, but it is relevant to maintenance. 10. FAA. Crew Resource Management Training. AC 120-51. Washington, DC. 11. FAA. Basics of Aviation Fatigue. AC 120-100. Washington, DC. Note: The FAA prepared this material for flight operations, but it is relevant to maintenance. 12. FAA. Fatigue Risk Management Systems for Aviation Safety. AC 120-103. Washington, DC. Note: The FAA prepared this material for flight operations, but it is relevant to maintenance. 13. FAA. Repair Station Training Program. AC 145-10. Washington, DC. Note: This AC addresses all aspects of maintenance training-specific design, development, delivery, and evaluation. It makes recommendations for HF training content so that it also meets EASA Foreign Part-145 requirements. 14. Hobbs, A., Avers, K. B., Hiles, J. J. (2011). Fatigue Risk Management in Aviation Maintenance: Current Best Practices and Potential Future Countermeasures. (Technical Report DOT/FAA/AM-11/10.) Washington, DC: FAA Office of Aerospace Medicine. Note: This document discusses many aspects of"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 40,
+          "chunk_id": "51e3ba9217159dbcb7d3e48bb60c702ce8fabee2",
+          "text": "have to use FAA Form 337, Major Repair and Alteration (Airframe, Powerplant, Propeller, or Appliance), to report a major alteration or major repair that you or an MP accomplished. b. Part 135 Major Repair and Major Alteration Reports. If you conduct operations under part 135, there is no requirement that requires you to submit reports of major alterations or major repairs. However, while a report is not required, the records of aircraft maintenance or alteration are required and you must make them available to us when we ask for them. NOTE: You should not confuse these alteration and repair reports with the current status listing of major alterations required under part 121 or the current status listing of major repairs and alterations required under part 135. 8-12. REQUIREMENTS FOR HISTORICAL OR SOURCE RECORDS. You do not have to keep historical or source records to prove that your required records, such as current status records that you must make, keep, and make available to the FAA, are true and accurate. Inherent with the requirements and objectives of your air carrier maintenance program, you must have a system to prepare, store, and retain your required maintenance"
+        },
+        {
+          "source": "AC_120-16G.pdf",
+          "doc_id": "AC 120-16G - Air Carrier Maintenance Programs",
+          "title": "AC 120-16G - Air Carrier Maintenance Programs",
+          "document_type": "AC",
+          "page": 34,
+          "chunk_id": "c323dda8c4e1ff073741c9348cf39174065f564e",
+          "text": "ervation and retrieval of all work performed on your aircraft. You must document your system in your maintenance manual. The primary objectives of these systems are the generation, storage, retention, and retrieval of accurate and complete air carrier aircraft maintenance records. As stated earlier, these records are primarily made to show that the U.S. standard airworthiness certificate of your air carrier aircraft is effective, and that your aircraft is Airworthy and capable of safe flight. b. Record Locations. FAA regulations (§ 119.59(b)(1)(ii)) also require you to make and keep a listing that identifies the location of each record, document, and report that you are required to make and keep, as well as a listing that identifies each person that is responsible for each of those records, documents, and reports. c. Airworthiness Directives (AD). FAA regulations (§§ 121.380(a)(2)(vii) and 135.439(a)(2)(v)) also require you to keep a record of the current status of applicable ADs, including the date and methods of compliance, and, if the AD involves recurring action, the time and date when the next action is required. 8-6. REQUIRED AIR CARRIER MAINTENANCE RECORDS. Current"
+        }
+      ],
+      "limitations": [
+        "This is a synthesis of the supplied documents, not a complete list of FAA maintenance requirements",
+        "Do not combine recommendations and mandatory requirements into one category",
+        "Do not provide operational maintenance instructions"
+      ]
+    }
+  ]
+}

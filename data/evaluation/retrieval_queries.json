@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": "Q001",
+    "question": "Are SAIB recommendations mandatory?",
+    "expected_document_type": "SAIB",
+    "topic": "mandatory recommendations"
+  },
+  {
+    "id": "Q002",
+    "question": "What does an Airworthiness Directive require?",
+    "expected_document_type": "AD",
+    "topic": "AD requirements"
+  },
+  {
+    "id": "Q003",
+    "question": "What is the purpose of an Advisory Circular?",
+    "expected_document_type": "AC",
+    "topic": "advisory guidance"
+  },
+  {
+    "id": "Q004",
+    "question": "What are the requirements for an aircraft maintenance program?",
+    "expected_document_type": null,
+    "topic": "maintenance program"
+  },
+  {
+    "id": "Q005",
+    "question": "What conditions make an Airworthiness Directive applicable to an aircraft?",
+    "expected_document_type": "AD",
+    "topic": "AD applicability"
+  },
+  {
+    "id": "Q006",
+    "question": "What information does a Special Airworthiness Information Bulletin provide?",
+    "expected_document_type": "SAIB",
+    "topic": "SAIB purpose"
+  },
+  {
+    "id": "Q007",
+    "question": "What guidance is available for maintenance human factors training?",
+    "expected_document_type": "AC",
+    "topic": "human factors training"
+  },
+  {
+    "id": "Q008",
+    "question": "What are the FAA recommendations for aircraft maintenance?",
+    "expected_document_type": null,
+    "topic": "general maintenance"
+  }
+]

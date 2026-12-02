@@ -1,0 +1,53 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Raw FAA documents - do not redistribute
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated vector and sparse indexes
+data/index/*
+!data/index/.gitkeep
+
+# Local database storage
+qdrant_storage/
+.qdrant/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local debugging scripts
+/debug_rag.py
+/evaluate_retrieval.py
+/test_retrieval.py
+/test_reranked_retrieval.py
+/scripts/inspect_*.py
+/scripts/test_gemini.py
+
+# Extracted source evidence
+data/evaluation/reference_evidence.txt

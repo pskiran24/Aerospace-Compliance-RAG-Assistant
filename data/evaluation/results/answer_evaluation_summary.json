@@ -1,0 +1,15 @@
+{
+  "benchmark_version": "1.0",
+  "total_questions": 8,
+  "successful_questions": 8,
+  "failed_questions": 0,
+  "average_latency_seconds": 8.145,
+  "average_key_point_coverage": 0.4958,
+  "average_reference_similarity": 0.0515,
+  "average_expected_source_coverage": 0.5312,
+  "questions_with_valid_citations": 8,
+  "citation_validity_rate": 1.0,
+  "abstained_questions": 0,
+  "blocked_questions": 0,
+  "evaluation_note": "Heuristic metrics only. Text similarity and key-point matching do not establish factual correctness or semantic citation support. Manual review is required."
+}
