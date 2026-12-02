@@ -1,5 +1,5 @@
-
-from functools import lru_cache
+﻿from functools import lru_cache
+import time
 import uuid
 
 from qdrant_client import QdrantClient, models
@@ -15,7 +15,13 @@ def embedder():
 
 @lru_cache
 def client():
-    return QdrantClient(url=settings().qdrant_url)
+    cfg = settings()
+
+    return QdrantClient(
+        url=cfg.qdrant_url,
+        api_key=cfg.qdrant_api_key,
+        timeout=180,
+    )
 
 
 def ensure_collection():
@@ -38,10 +44,13 @@ def upsert_chunks(chunks):
     cfg, db = settings(), client()
     ensure_collection()
 
+    print(f"Generating embeddings for {len(chunks)} chunks...")
+
     vectors = embedder().encode(
         [c["text"] for c in chunks],
         normalize_embeddings=True,
         show_progress_bar=True,
+        batch_size=16,
     ).tolist()
 
     points = [
@@ -53,9 +62,47 @@ def upsert_chunks(chunks):
         for c, v in zip(chunks, vectors)
     ]
 
-    db.upsert(collection_name=cfg.collection, points=points)
+    batch_size = 25
+    total_uploaded = 0
 
-    return len(points)
+    for start in range(0, len(points), batch_size):
+        batch = points[start:start + batch_size]
+        batch_number = (start // batch_size) + 1
+        total_batches = (len(points) + batch_size - 1) // batch_size
+
+        for attempt in range(1, 4):
+            try:
+                db.upsert(
+                    collection_name=cfg.collection,
+                    points=batch,
+                    wait=True,
+                )
+
+                total_uploaded += len(batch)
+
+                print(
+                    f"Uploaded batch {batch_number}/{total_batches} "
+                    f"({total_uploaded}/{len(points)} points)"
+                )
+                break
+
+            except Exception as exc:
+                if attempt == 3:
+                    print(f"Batch {batch_number} failed after 3 attempts.")
+                    raise
+
+                wait_seconds = 2 ** attempt
+
+                print(
+                    f"Batch {batch_number} attempt {attempt} failed: {exc}"
+                )
+                print(f"Retrying in {wait_seconds} seconds...")
+
+                time.sleep(wait_seconds)
+
+    print(f"Successfully uploaded {total_uploaded} points to Qdrant.")
+
+    return total_uploaded
 
 
 def search_dense(query, limit=12):

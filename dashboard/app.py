@@ -357,7 +357,9 @@ with st.sidebar:
 
     st.caption("Backend: FastAPI")
     st.caption("Vector database: Qdrant")
-    st.caption("Generation: Local Ollama")
+    st.caption(
+    f"Generation: {os.getenv('GENERATION_PROVIDER', 'gemini').upper()}"
+)
 
     st.divider()
 
