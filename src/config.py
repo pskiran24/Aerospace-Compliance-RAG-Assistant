@@ -20,6 +20,7 @@ class Settings:
         "QDRANT_URL",
         "http://localhost:6333"
     )
+    qdrant_api_key = os.getenv("QDRANT_API_KEY", "").strip() or None
     collection = os.getenv(
         "QDRANT_COLLECTION",
         "aerospace_documents"
