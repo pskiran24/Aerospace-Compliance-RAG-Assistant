@@ -8,10 +8,30 @@ import streamlit as st
 # 1. CONFIGURATION
 # =========================================================
 
-API = os.getenv(
-    "API_BASE_URL",
-    "http://localhost:8000"
-).rstrip("/")
+def get_api_base_url():
+    """Read API URL from Streamlit Secrets or environment."""
+
+    try:
+        api_url = st.secrets.get("API_BASE_URL", "")
+    except Exception:
+        api_url = ""
+
+    if not api_url:
+        api_url = os.getenv("API_BASE_URL", "")
+
+    if not api_url:
+        api_url = "http://localhost:8000"
+
+    return api_url.strip().rstrip("/")
+
+
+API = get_api_base_url()
+
+GENERATION_PROVIDER = os.getenv(
+    "GENERATION_PROVIDER",
+    "gemini"
+).upper()
+
 
 st.set_page_config(
     page_title="AeroIntel | Aerospace Compliance",
@@ -183,7 +203,7 @@ def check_api_health():
     try:
         response = requests.get(
             f"{API}/health",
-            timeout=5
+            timeout=15
         )
 
         return response.ok
@@ -357,9 +377,7 @@ with st.sidebar:
 
     st.caption("Backend: FastAPI")
     st.caption("Vector database: Qdrant")
-    st.caption(
-    f"Generation: {os.getenv('GENERATION_PROVIDER', 'gemini').upper()}"
-)
+    st.caption(f"Generation: {GENERATION_PROVIDER}")
 
     st.divider()
 
@@ -474,7 +492,7 @@ if submit:
     elif not api_healthy:
 
         st.error(
-            "API is unavailable. Start FastAPI and try again."
+            "API is unavailable. Please try again later."
         )
 
     else:
@@ -497,7 +515,8 @@ if submit:
 
             st.error(
                 "The request timed out. "
-                "The local language model may need more time."
+                "The hosted backend may be waking up or processing "
+                "the request. Please try again."
             )
 
         except requests.HTTPError as exc:
@@ -606,7 +625,7 @@ st.html("""
     <br><br>
 
     Built with FastAPI · Streamlit · Qdrant · BM25 ·
-    Sentence Transformers · Ollama
+    FastEmbed · Gemini
 
     <br><br>
 
@@ -619,5 +638,3 @@ st.html("""
 
 </div>
 """)
-
-
