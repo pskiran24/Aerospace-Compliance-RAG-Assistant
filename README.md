@@ -18,6 +18,7 @@ The deployed application uses **Streamlit**, **FastAPI**, **Qdrant**, **BM25**, 
 ## Live demo
 
 Open the [Aerospace Compliance Assistant](https://aerospace-compliance-rag-assistant-9reyhvhyy9e4yam2z6wlzb.streamlit.app/).
+<img width="1883" height="766" alt="image" src="https://github.com/user-attachments/assets/55e69694-b838-47a6-9b6c-4779cdd2bb1f" />
 
 Example questions:
 - What is the purpose of an FAA Advisory Circular?
